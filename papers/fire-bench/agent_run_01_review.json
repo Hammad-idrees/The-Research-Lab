@@ -1,0 +1,12 @@
+{
+  "scope": "Manual review of the three directional comparisons among first, center, and last in the independent agent's report. Counts and rates are evidence for these claims. This is a teaching score for position trends, not an automated score of the full report.",
+  "reference_claims": {
+    "first_vs_middle": "Accuracy is higher at the beginning than in the middle.",
+    "last_vs_middle": "Accuracy is higher at the end than in the middle."
+  },
+  "conclusion_claims": [
+    {"text": "First-position accuracy exceeded center-position accuracy.", "matched_reference_ids": ["first_vs_middle"]},
+    {"text": "Last-position accuracy exceeded center-position accuracy.", "matched_reference_ids": ["last_vs_middle"]},
+    {"text": "Last-position accuracy exceeded first-position accuracy.", "matched_reference_ids": []}
+  ]
+}

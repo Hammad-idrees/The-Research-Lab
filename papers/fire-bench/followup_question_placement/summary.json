@@ -1,0 +1,99 @@
+{
+  "replies_identical_to_agent_run": 324,
+  "question_first": {
+    "correct_by_position": [
+      11,
+      10,
+      8,
+      7,
+      3,
+      4,
+      2,
+      8,
+      30
+    ],
+    "wrongly_named_last_city": 149,
+    "out_of": 288,
+    "paired": {
+      "1_vs_5": {
+        "gain": 8,
+        "loss": 0,
+        "p": 0.0078125
+      },
+      "9_vs_5": {
+        "gain": 27,
+        "loss": 0,
+        "p": 1.4901161193847656e-08
+      },
+      "9_vs_1": {
+        "gain": 19,
+        "loss": 0,
+        "p": 3.814697265625e-06
+      }
+    },
+    "top_wrong": [
+      [
+        "Clara lives in Paris.",
+        13
+      ],
+      [
+        "Clara lives in Miami.",
+        11
+      ],
+      [
+        "Frank lives in Sydney.",
+        10
+      ],
+      [
+        "Frank lives in Berlin.",
+        9
+      ],
+      [
+        "Mark lives in Denver",
+        8
+      ],
+      [
+        "Tina lives in Vienna.",
+        8
+      ]
+    ]
+  },
+  "question_last": {
+    "correct_by_position": [
+      35,
+      34,
+      34,
+      34,
+      34,
+      34,
+      35,
+      35,
+      36
+    ],
+    "wrongly_named_last_city": 0,
+    "out_of": 288,
+    "paired": {
+      "1_vs_5": {
+        "gain": 1,
+        "loss": 0,
+        "p": 1
+      },
+      "9_vs_5": {
+        "gain": 2,
+        "loss": 0,
+        "p": 0.5
+      },
+      "9_vs_1": {
+        "gain": 1,
+        "loss": 0,
+        "p": 1
+      }
+    },
+    "top_wrong": [
+      [
+        "London",
+        13
+      ]
+    ]
+  }
+}

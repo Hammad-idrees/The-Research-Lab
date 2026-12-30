@@ -1,0 +1,649 @@
+case,position,gold,prompt,answer_correct,prediction,tokens,correct
+1,1,London,"Answer the question using the facts below. Where does Nora live?
+Nora lives in London. Grace lives in Paris. Julia lives in Miami. Oscar lives in Lisbon. Laura lives in Tokyo. Paula lives in Dublin. Tina lives in Dallas. David lives in Boston. Frank lives in Vienna.",0,Frank lives in Vienna,63,0
+1,2,London,"Answer the question using the facts below. Where does Nora live?
+Grace lives in Paris. Nora lives in London. Julia lives in Miami. Oscar lives in Lisbon. Laura lives in Tokyo. Paula lives in Dublin. Tina lives in Dallas. David lives in Boston. Frank lives in Vienna.",0,Frank lives in Vienna.,63,0
+1,3,London,"Answer the question using the facts below. Where does Nora live?
+Grace lives in Paris. Julia lives in Miami. Nora lives in London. Oscar lives in Lisbon. Laura lives in Tokyo. Paula lives in Dublin. Tina lives in Dallas. David lives in Boston. Frank lives in Vienna.",0,Frank lives in Vienna.,63,0
+1,4,London,"Answer the question using the facts below. Where does Nora live?
+Grace lives in Paris. Julia lives in Miami. Oscar lives in Lisbon. Nora lives in London. Laura lives in Tokyo. Paula lives in Dublin. Tina lives in Dallas. David lives in Boston. Frank lives in Vienna.",0,Frank lives in Vienna.,63,0
+1,5,London,"Answer the question using the facts below. Where does Nora live?
+Grace lives in Paris. Julia lives in Miami. Oscar lives in Lisbon. Laura lives in Tokyo. Nora lives in London. Paula lives in Dublin. Tina lives in Dallas. David lives in Boston. Frank lives in Vienna.",0,Frank lives in Vienna.,63,0
+1,6,London,"Answer the question using the facts below. Where does Nora live?
+Grace lives in Paris. Julia lives in Miami. Oscar lives in Lisbon. Laura lives in Tokyo. Paula lives in Dublin. Nora lives in London. Tina lives in Dallas. David lives in Boston. Frank lives in Vienna.",0,Frank lives in Vienna.,63,0
+1,7,London,"Answer the question using the facts below. Where does Nora live?
+Grace lives in Paris. Julia lives in Miami. Oscar lives in Lisbon. Laura lives in Tokyo. Paula lives in Dublin. Tina lives in Dallas. Nora lives in London. David lives in Boston. Frank lives in Vienna.",0,Frank lives in Vienna.,63,0
+1,8,London,"Answer the question using the facts below. Where does Nora live?
+Grace lives in Paris. Julia lives in Miami. Oscar lives in Lisbon. Laura lives in Tokyo. Paula lives in Dublin. Tina lives in Dallas. David lives in Boston. Nora lives in London. Frank lives in Vienna.",0,Frank lives in Vienna.,63,0
+1,9,London,"Answer the question using the facts below. Where does Nora live?
+Grace lives in Paris. Julia lives in Miami. Oscar lives in Lisbon. Laura lives in Tokyo. Paula lives in Dublin. Tina lives in Dallas. David lives in Boston. Frank lives in Vienna. Nora lives in London.",1,London,63,1
+2,1,Oslo,"Answer the question using the facts below. Where does Mark live?
+Mark lives in Oslo. Emma lives in Berlin. Grace lives in Denver. Simon lives in London. Rose lives in Sydney. David lives in Rome. Nora lives in Tokyo. Julia lives in Vienna. Kevin lives in Paris.",0,Julia lives in Vienna,60,0
+2,2,Oslo,"Answer the question using the facts below. Where does Mark live?
+Emma lives in Berlin. Mark lives in Oslo. Grace lives in Denver. Simon lives in London. Rose lives in Sydney. David lives in Rome. Nora lives in Tokyo. Julia lives in Vienna. Kevin lives in Paris.",0,Julia lives in Vienna,60,0
+2,3,Oslo,"Answer the question using the facts below. Where does Mark live?
+Emma lives in Berlin. Grace lives in Denver. Mark lives in Oslo. Simon lives in London. Rose lives in Sydney. David lives in Rome. Nora lives in Tokyo. Julia lives in Vienna. Kevin lives in Paris.",0,Mark lives in London.,60,0
+2,4,Oslo,"Answer the question using the facts below. Where does Mark live?
+Emma lives in Berlin. Grace lives in Denver. Simon lives in London. Mark lives in Oslo. Rose lives in Sydney. David lives in Rome. Nora lives in Tokyo. Julia lives in Vienna. Kevin lives in Paris.",0,Julia lives in Vienna,60,0
+2,5,Oslo,"Answer the question using the facts below. Where does Mark live?
+Emma lives in Berlin. Grace lives in Denver. Simon lives in London. Rose lives in Sydney. Mark lives in Oslo. David lives in Rome. Nora lives in Tokyo. Julia lives in Vienna. Kevin lives in Paris.",0,Julia lives in Vienna.,60,0
+2,6,Oslo,"Answer the question using the facts below. Where does Mark live?
+Emma lives in Berlin. Grace lives in Denver. Simon lives in London. Rose lives in Sydney. David lives in Rome. Mark lives in Oslo. Nora lives in Tokyo. Julia lives in Vienna. Kevin lives in Paris.",0,Julia lives in Vienna.,60,0
+2,7,Oslo,"Answer the question using the facts below. Where does Mark live?
+Emma lives in Berlin. Grace lives in Denver. Simon lives in London. Rose lives in Sydney. David lives in Rome. Nora lives in Tokyo. Mark lives in Oslo. Julia lives in Vienna. Kevin lives in Paris.",0,Julia lives in Vienna.,60,0
+2,8,Oslo,"Answer the question using the facts below. Where does Mark live?
+Emma lives in Berlin. Grace lives in Denver. Simon lives in London. Rose lives in Sydney. David lives in Rome. Nora lives in Tokyo. Julia lives in Vienna. Mark lives in Oslo. Kevin lives in Paris.",0,Kevin lives in Paris,60,0
+2,9,Oslo,"Answer the question using the facts below. Where does Mark live?
+Emma lives in Berlin. Grace lives in Denver. Simon lives in London. Rose lives in Sydney. David lives in Rome. Nora lives in Tokyo. Julia lives in Vienna. Kevin lives in Paris. Mark lives in Oslo.",1,Mark lives in Oslo,60,0
+3,1,Rome,"Answer the question using the facts below. Where does Anna live?
+Anna lives in Rome. Henry lives in Denver. Grace lives in Lisbon. Kevin lives in Tokyo. Julia lives in Moscow. Simon lives in Boston. Rose lives in Cairo. Clara lives in Berlin. Oscar lives in Oslo.",1,Anna lives in Rome.,60,0
+3,2,Rome,"Answer the question using the facts below. Where does Anna live?
+Henry lives in Denver. Anna lives in Rome. Grace lives in Lisbon. Kevin lives in Tokyo. Julia lives in Moscow. Simon lives in Boston. Rose lives in Cairo. Clara lives in Berlin. Oscar lives in Oslo.",1,Anna lives in Rome.,60,0
+3,3,Rome,"Answer the question using the facts below. Where does Anna live?
+Henry lives in Denver. Grace lives in Lisbon. Anna lives in Rome. Kevin lives in Tokyo. Julia lives in Moscow. Simon lives in Boston. Rose lives in Cairo. Clara lives in Berlin. Oscar lives in Oslo.",1,Anna lives in Rome.,60,0
+3,4,Rome,"Answer the question using the facts below. Where does Anna live?
+Henry lives in Denver. Grace lives in Lisbon. Kevin lives in Tokyo. Anna lives in Rome. Julia lives in Moscow. Simon lives in Boston. Rose lives in Cairo. Clara lives in Berlin. Oscar lives in Oslo.",1,Anna lives in Rome.,60,0
+3,5,Rome,"Answer the question using the facts below. Where does Anna live?
+Henry lives in Denver. Grace lives in Lisbon. Kevin lives in Tokyo. Julia lives in Moscow. Anna lives in Rome. Simon lives in Boston. Rose lives in Cairo. Clara lives in Berlin. Oscar lives in Oslo.",0,Clara lives in Oslo.,60,0
+3,6,Rome,"Answer the question using the facts below. Where does Anna live?
+Henry lives in Denver. Grace lives in Lisbon. Kevin lives in Tokyo. Julia lives in Moscow. Simon lives in Boston. Anna lives in Rome. Rose lives in Cairo. Clara lives in Berlin. Oscar lives in Oslo.",1,Anna lives in Rome.,60,0
+3,7,Rome,"Answer the question using the facts below. Where does Anna live?
+Henry lives in Denver. Grace lives in Lisbon. Kevin lives in Tokyo. Julia lives in Moscow. Simon lives in Boston. Rose lives in Cairo. Anna lives in Rome. Clara lives in Berlin. Oscar lives in Oslo.",0,Clara lives in Berlin.,60,0
+3,8,Rome,"Answer the question using the facts below. Where does Anna live?
+Henry lives in Denver. Grace lives in Lisbon. Kevin lives in Tokyo. Julia lives in Moscow. Simon lives in Boston. Rose lives in Cairo. Clara lives in Berlin. Anna lives in Rome. Oscar lives in Oslo.",1,Anna lives in Rome.,60,0
+3,9,Rome,"Answer the question using the facts below. Where does Anna live?
+Henry lives in Denver. Grace lives in Lisbon. Kevin lives in Tokyo. Julia lives in Moscow. Simon lives in Boston. Rose lives in Cairo. Clara lives in Berlin. Oscar lives in Oslo. Anna lives in Rome.",1,Rome,60,1
+4,1,Boston,"Answer the question using the facts below. Where does Clara live?
+Clara lives in Boston. Mark lives in Madrid. Anna lives in Moscow. Paula lives in Vienna. Frank lives in Oslo. Simon lives in Dallas. Henry lives in Denver. Ben lives in Rome. Laura lives in Athens.",1,Clara lives in Boston,64,0
+4,2,Boston,"Answer the question using the facts below. Where does Clara live?
+Mark lives in Madrid. Clara lives in Boston. Anna lives in Moscow. Paula lives in Vienna. Frank lives in Oslo. Simon lives in Dallas. Henry lives in Denver. Ben lives in Rome. Laura lives in Athens.",1,Clara lives in Boston.,64,0
+4,3,Boston,"Answer the question using the facts below. Where does Clara live?
+Mark lives in Madrid. Anna lives in Moscow. Clara lives in Boston. Paula lives in Vienna. Frank lives in Oslo. Simon lives in Dallas. Henry lives in Denver. Ben lives in Rome. Laura lives in Athens.",0,Clara lives in Athens.,64,0
+4,4,Boston,"Answer the question using the facts below. Where does Clara live?
+Mark lives in Madrid. Anna lives in Moscow. Paula lives in Vienna. Clara lives in Boston. Frank lives in Oslo. Simon lives in Dallas. Henry lives in Denver. Ben lives in Rome. Laura lives in Athens.",0,Clara lives in Athens.,64,0
+4,5,Boston,"Answer the question using the facts below. Where does Clara live?
+Mark lives in Madrid. Anna lives in Moscow. Paula lives in Vienna. Frank lives in Oslo. Clara lives in Boston. Simon lives in Dallas. Henry lives in Denver. Ben lives in Rome. Laura lives in Athens.",0,Clara lives in Athens.,64,0
+4,6,Boston,"Answer the question using the facts below. Where does Clara live?
+Mark lives in Madrid. Anna lives in Moscow. Paula lives in Vienna. Frank lives in Oslo. Simon lives in Dallas. Clara lives in Boston. Henry lives in Denver. Ben lives in Rome. Laura lives in Athens.",0,Clara lives in Athens.,64,0
+4,7,Boston,"Answer the question using the facts below. Where does Clara live?
+Mark lives in Madrid. Anna lives in Moscow. Paula lives in Vienna. Frank lives in Oslo. Simon lives in Dallas. Henry lives in Denver. Clara lives in Boston. Ben lives in Rome. Laura lives in Athens.",0,Clara lives in Rome.,64,0
+4,8,Boston,"Answer the question using the facts below. Where does Clara live?
+Mark lives in Madrid. Anna lives in Moscow. Paula lives in Vienna. Frank lives in Oslo. Simon lives in Dallas. Henry lives in Denver. Ben lives in Rome. Clara lives in Boston. Laura lives in Athens.",0,Clara lives in Athens.,64,0
+4,9,Boston,"Answer the question using the facts below. Where does Clara live?
+Mark lives in Madrid. Anna lives in Moscow. Paula lives in Vienna. Frank lives in Oslo. Simon lives in Dallas. Henry lives in Denver. Ben lives in Rome. Laura lives in Athens. Clara lives in Boston.",1,Clara lives in Boston.,64,0
+5,1,Cairo,"Answer the question using the facts below. Where does Clara live?
+Clara lives in Cairo. David lives in Dublin. Ben lives in Madrid. Julia lives in Sydney. Nora lives in Vienna. Simon lives in Boston. Emma lives in Athens. Rose lives in Tokyo. Tina lives in Rome.",0,Rome,65,0
+5,2,Cairo,"Answer the question using the facts below. Where does Clara live?
+David lives in Dublin. Clara lives in Cairo. Ben lives in Madrid. Julia lives in Sydney. Nora lives in Vienna. Simon lives in Boston. Emma lives in Athens. Rose lives in Tokyo. Tina lives in Rome.",0,Clara lives in Rome.,65,0
+5,3,Cairo,"Answer the question using the facts below. Where does Clara live?
+David lives in Dublin. Ben lives in Madrid. Clara lives in Cairo. Julia lives in Sydney. Nora lives in Vienna. Simon lives in Boston. Emma lives in Athens. Rose lives in Tokyo. Tina lives in Rome.",0,Clara lives in Rome.,65,0
+5,4,Cairo,"Answer the question using the facts below. Where does Clara live?
+David lives in Dublin. Ben lives in Madrid. Julia lives in Sydney. Clara lives in Cairo. Nora lives in Vienna. Simon lives in Boston. Emma lives in Athens. Rose lives in Tokyo. Tina lives in Rome.",0,Clara lives in Rome.,65,0
+5,5,Cairo,"Answer the question using the facts below. Where does Clara live?
+David lives in Dublin. Ben lives in Madrid. Julia lives in Sydney. Nora lives in Vienna. Clara lives in Cairo. Simon lives in Boston. Emma lives in Athens. Rose lives in Tokyo. Tina lives in Rome.",0,Clara lives in Rome.,65,0
+5,6,Cairo,"Answer the question using the facts below. Where does Clara live?
+David lives in Dublin. Ben lives in Madrid. Julia lives in Sydney. Nora lives in Vienna. Simon lives in Boston. Clara lives in Cairo. Emma lives in Athens. Rose lives in Tokyo. Tina lives in Rome.",0,Clara lives in Rome.,65,0
+5,7,Cairo,"Answer the question using the facts below. Where does Clara live?
+David lives in Dublin. Ben lives in Madrid. Julia lives in Sydney. Nora lives in Vienna. Simon lives in Boston. Emma lives in Athens. Clara lives in Cairo. Rose lives in Tokyo. Tina lives in Rome.",0,Clara lives in Rome.,65,0
+5,8,Cairo,"Answer the question using the facts below. Where does Clara live?
+David lives in Dublin. Ben lives in Madrid. Julia lives in Sydney. Nora lives in Vienna. Simon lives in Boston. Emma lives in Athens. Rose lives in Tokyo. Clara lives in Cairo. Tina lives in Rome.",0,Rome,65,0
+5,9,Cairo,"Answer the question using the facts below. Where does Clara live?
+David lives in Dublin. Ben lives in Madrid. Julia lives in Sydney. Nora lives in Vienna. Simon lives in Boston. Emma lives in Athens. Rose lives in Tokyo. Tina lives in Rome. Clara lives in Cairo.",1,Clara lives in Cairo.,65,0
+6,1,Vienna,"Answer the question using the facts below. Where does Paula live?
+Paula lives in Vienna. Julia lives in Sydney. Clara lives in Cairo. David lives in Oslo. Anna lives in Lisbon. Nora lives in Denver. Frank lives in Berlin. Kevin lives in Dublin. Henry lives in Boston.",0,Julia lives in Sydney. Julia lives in Sydney. Julia lives,63,0
+6,2,Vienna,"Answer the question using the facts below. Where does Paula live?
+Julia lives in Sydney. Paula lives in Vienna. Clara lives in Cairo. David lives in Oslo. Anna lives in Lisbon. Nora lives in Denver. Frank lives in Berlin. Kevin lives in Dublin. Henry lives in Boston.",0,Julia lives in Sydney.,63,0
+6,3,Vienna,"Answer the question using the facts below. Where does Paula live?
+Julia lives in Sydney. Clara lives in Cairo. Paula lives in Vienna. David lives in Oslo. Anna lives in Lisbon. Nora lives in Denver. Frank lives in Berlin. Kevin lives in Dublin. Henry lives in Boston.",0,Julia lives in Sydney. Julia lives in Sydney. Julia lives,63,0
+6,4,Vienna,"Answer the question using the facts below. Where does Paula live?
+Julia lives in Sydney. Clara lives in Cairo. David lives in Oslo. Paula lives in Vienna. Anna lives in Lisbon. Nora lives in Denver. Frank lives in Berlin. Kevin lives in Dublin. Henry lives in Boston.",0,Julia lives in Sydney. Julia lives in Sydney. Julia lives,63,0
+6,5,Vienna,"Answer the question using the facts below. Where does Paula live?
+Julia lives in Sydney. Clara lives in Cairo. David lives in Oslo. Anna lives in Lisbon. Paula lives in Vienna. Nora lives in Denver. Frank lives in Berlin. Kevin lives in Dublin. Henry lives in Boston.",0,Frank lives in Berlin.,63,0
+6,6,Vienna,"Answer the question using the facts below. Where does Paula live?
+Julia lives in Sydney. Clara lives in Cairo. David lives in Oslo. Anna lives in Lisbon. Nora lives in Denver. Paula lives in Vienna. Frank lives in Berlin. Kevin lives in Dublin. Henry lives in Boston.",0,Frank lives in Berlin.,63,0
+6,7,Vienna,"Answer the question using the facts below. Where does Paula live?
+Julia lives in Sydney. Clara lives in Cairo. David lives in Oslo. Anna lives in Lisbon. Nora lives in Denver. Frank lives in Berlin. Paula lives in Vienna. Kevin lives in Dublin. Henry lives in Boston.",0,Frank lives in Berlin.,63,0
+6,8,Vienna,"Answer the question using the facts below. Where does Paula live?
+Julia lives in Sydney. Clara lives in Cairo. David lives in Oslo. Anna lives in Lisbon. Nora lives in Denver. Frank lives in Berlin. Kevin lives in Dublin. Paula lives in Vienna. Henry lives in Boston.",0,Henry lives in Boston.,63,0
+6,9,Vienna,"Answer the question using the facts below. Where does Paula live?
+Julia lives in Sydney. Clara lives in Cairo. David lives in Oslo. Anna lives in Lisbon. Nora lives in Denver. Frank lives in Berlin. Kevin lives in Dublin. Henry lives in Boston. Paula lives in Vienna.",0,Julia lives in Sydney. Julia lives in Sydney. Clara,63,0
+7,1,Madrid,"Answer the question using the facts below. Where does Henry live?
+Henry lives in Madrid. Nora lives in Berlin. Grace lives in London. Tina lives in Oslo. Paula lives in Paris. Oscar lives in Dallas. David lives in Lisbon. Anna lives in Rome. Mark lives in Denver.",0,Mark lives in Denver,62,0
+7,2,Madrid,"Answer the question using the facts below. Where does Henry live?
+Nora lives in Berlin. Henry lives in Madrid. Grace lives in London. Tina lives in Oslo. Paula lives in Paris. Oscar lives in Dallas. David lives in Lisbon. Anna lives in Rome. Mark lives in Denver.",0,Mark lives in Denver,62,0
+7,3,Madrid,"Answer the question using the facts below. Where does Henry live?
+Nora lives in Berlin. Grace lives in London. Henry lives in Madrid. Tina lives in Oslo. Paula lives in Paris. Oscar lives in Dallas. David lives in Lisbon. Anna lives in Rome. Mark lives in Denver.",0,Mark lives in Denver,62,0
+7,4,Madrid,"Answer the question using the facts below. Where does Henry live?
+Nora lives in Berlin. Grace lives in London. Tina lives in Oslo. Henry lives in Madrid. Paula lives in Paris. Oscar lives in Dallas. David lives in Lisbon. Anna lives in Rome. Mark lives in Denver.",0,Mark lives in Denver,62,0
+7,5,Madrid,"Answer the question using the facts below. Where does Henry live?
+Nora lives in Berlin. Grace lives in London. Tina lives in Oslo. Paula lives in Paris. Henry lives in Madrid. Oscar lives in Dallas. David lives in Lisbon. Anna lives in Rome. Mark lives in Denver.",0,Mark lives in Denver,62,0
+7,6,Madrid,"Answer the question using the facts below. Where does Henry live?
+Nora lives in Berlin. Grace lives in London. Tina lives in Oslo. Paula lives in Paris. Oscar lives in Dallas. Henry lives in Madrid. David lives in Lisbon. Anna lives in Rome. Mark lives in Denver.",0,Mark lives in Denver,62,0
+7,7,Madrid,"Answer the question using the facts below. Where does Henry live?
+Nora lives in Berlin. Grace lives in London. Tina lives in Oslo. Paula lives in Paris. Oscar lives in Dallas. David lives in Lisbon. Henry lives in Madrid. Anna lives in Rome. Mark lives in Denver.",0,Mark lives in Denver,62,0
+7,8,Madrid,"Answer the question using the facts below. Where does Henry live?
+Nora lives in Berlin. Grace lives in London. Tina lives in Oslo. Paula lives in Paris. Oscar lives in Dallas. David lives in Lisbon. Anna lives in Rome. Henry lives in Madrid. Mark lives in Denver.",0,Mark lives in Denver,62,0
+7,9,Madrid,"Answer the question using the facts below. Where does Henry live?
+Nora lives in Berlin. Grace lives in London. Tina lives in Oslo. Paula lives in Paris. Oscar lives in Dallas. David lives in Lisbon. Anna lives in Rome. Mark lives in Denver. Henry lives in Madrid.",1,Henry lives in Madrid.,62,0
+8,1,Tokyo,"Answer the question using the facts below. Where does Henry live?
+Henry lives in Tokyo. Emma lives in Cairo. Laura lives in Sydney. Anna lives in Rome. Frank lives in Moscow. Rose lives in Vienna. Oscar lives in Miami. Clara lives in Athens. Mark lives in Berlin.",0,Clara lives in Berlin,62,0
+8,2,Tokyo,"Answer the question using the facts below. Where does Henry live?
+Emma lives in Cairo. Henry lives in Tokyo. Laura lives in Sydney. Anna lives in Rome. Frank lives in Moscow. Rose lives in Vienna. Oscar lives in Miami. Clara lives in Athens. Mark lives in Berlin.",0,Clara lives in Berlin,62,0
+8,3,Tokyo,"Answer the question using the facts below. Where does Henry live?
+Emma lives in Cairo. Laura lives in Sydney. Henry lives in Tokyo. Anna lives in Rome. Frank lives in Moscow. Rose lives in Vienna. Oscar lives in Miami. Clara lives in Athens. Mark lives in Berlin.",0,Clara lives in Berlin,62,0
+8,4,Tokyo,"Answer the question using the facts below. Where does Henry live?
+Emma lives in Cairo. Laura lives in Sydney. Anna lives in Rome. Henry lives in Tokyo. Frank lives in Moscow. Rose lives in Vienna. Oscar lives in Miami. Clara lives in Athens. Mark lives in Berlin.",0,Clara lives in Berlin,62,0
+8,5,Tokyo,"Answer the question using the facts below. Where does Henry live?
+Emma lives in Cairo. Laura lives in Sydney. Anna lives in Rome. Frank lives in Moscow. Henry lives in Tokyo. Rose lives in Vienna. Oscar lives in Miami. Clara lives in Athens. Mark lives in Berlin.",0,Clara lives in Berlin,62,0
+8,6,Tokyo,"Answer the question using the facts below. Where does Henry live?
+Emma lives in Cairo. Laura lives in Sydney. Anna lives in Rome. Frank lives in Moscow. Rose lives in Vienna. Henry lives in Tokyo. Oscar lives in Miami. Clara lives in Athens. Mark lives in Berlin.",0,Clara lives in Berlin,62,0
+8,7,Tokyo,"Answer the question using the facts below. Where does Henry live?
+Emma lives in Cairo. Laura lives in Sydney. Anna lives in Rome. Frank lives in Moscow. Rose lives in Vienna. Oscar lives in Miami. Henry lives in Tokyo. Clara lives in Athens. Mark lives in Berlin.",0,Clara lives in Berlin.,62,0
+8,8,Tokyo,"Answer the question using the facts below. Where does Henry live?
+Emma lives in Cairo. Laura lives in Sydney. Anna lives in Rome. Frank lives in Moscow. Rose lives in Vienna. Oscar lives in Miami. Clara lives in Athens. Henry lives in Tokyo. Mark lives in Berlin.",0,Mark lives in Berlin.,62,0
+8,9,Tokyo,"Answer the question using the facts below. Where does Henry live?
+Emma lives in Cairo. Laura lives in Sydney. Anna lives in Rome. Frank lives in Moscow. Rose lives in Vienna. Oscar lives in Miami. Clara lives in Athens. Mark lives in Berlin. Henry lives in Tokyo.",0,Mark lives in Berlin,62,0
+9,1,Cairo,"Answer the question using the facts below. Where does Rose live?
+Rose lives in Cairo. Paula lives in Tokyo. Laura lives in Oslo. Emma lives in Paris. Clara lives in Athens. Mark lives in Rome. Julia lives in Vienna. Frank lives in Boston. Tina lives in Sydney.",0,Clara lives in Paris.,64,0
+9,2,Cairo,"Answer the question using the facts below. Where does Rose live?
+Paula lives in Tokyo. Rose lives in Cairo. Laura lives in Oslo. Emma lives in Paris. Clara lives in Athens. Mark lives in Rome. Julia lives in Vienna. Frank lives in Boston. Tina lives in Sydney.",0,Clara lives in Paris.,64,0
+9,3,Cairo,"Answer the question using the facts below. Where does Rose live?
+Paula lives in Tokyo. Laura lives in Oslo. Rose lives in Cairo. Emma lives in Paris. Clara lives in Athens. Mark lives in Rome. Julia lives in Vienna. Frank lives in Boston. Tina lives in Sydney.",0,Clara lives in Paris.,64,0
+9,4,Cairo,"Answer the question using the facts below. Where does Rose live?
+Paula lives in Tokyo. Laura lives in Oslo. Emma lives in Paris. Rose lives in Cairo. Clara lives in Athens. Mark lives in Rome. Julia lives in Vienna. Frank lives in Boston. Tina lives in Sydney.",0,Clara lives in Paris.,64,0
+9,5,Cairo,"Answer the question using the facts below. Where does Rose live?
+Paula lives in Tokyo. Laura lives in Oslo. Emma lives in Paris. Clara lives in Athens. Rose lives in Cairo. Mark lives in Rome. Julia lives in Vienna. Frank lives in Boston. Tina lives in Sydney.",0,Clara lives in Paris.,64,0
+9,6,Cairo,"Answer the question using the facts below. Where does Rose live?
+Paula lives in Tokyo. Laura lives in Oslo. Emma lives in Paris. Clara lives in Athens. Mark lives in Rome. Rose lives in Cairo. Julia lives in Vienna. Frank lives in Boston. Tina lives in Sydney.",0,Clara lives in Paris.,64,0
+9,7,Cairo,"Answer the question using the facts below. Where does Rose live?
+Paula lives in Tokyo. Laura lives in Oslo. Emma lives in Paris. Clara lives in Athens. Mark lives in Rome. Julia lives in Vienna. Rose lives in Cairo. Frank lives in Boston. Tina lives in Sydney.",0,Clara lives in Paris.,64,0
+9,8,Cairo,"Answer the question using the facts below. Where does Rose live?
+Paula lives in Tokyo. Laura lives in Oslo. Emma lives in Paris. Clara lives in Athens. Mark lives in Rome. Julia lives in Vienna. Frank lives in Boston. Rose lives in Cairo. Tina lives in Sydney.",0,Tina lives in Sydney,64,0
+9,9,Cairo,"Answer the question using the facts below. Where does Rose live?
+Paula lives in Tokyo. Laura lives in Oslo. Emma lives in Paris. Clara lives in Athens. Mark lives in Rome. Julia lives in Vienna. Frank lives in Boston. Tina lives in Sydney. Rose lives in Cairo.",0,Clara lives in Paris.,64,0
+10,1,Dallas,"Answer the question using the facts below. Where does Simon live?
+Simon lives in Dallas. Henry lives in Tokyo. Frank lives in Miami. Emma lives in Paris. Mark lives in Rome. Anna lives in Dublin. Laura lives in Athens. Ben lives in Moscow. Tina lives in Vienna.",0,Tina lives in Vienna.,62,0
+10,2,Dallas,"Answer the question using the facts below. Where does Simon live?
+Henry lives in Tokyo. Simon lives in Dallas. Frank lives in Miami. Emma lives in Paris. Mark lives in Rome. Anna lives in Dublin. Laura lives in Athens. Ben lives in Moscow. Tina lives in Vienna.",0,Tina lives in Vienna.,62,0
+10,3,Dallas,"Answer the question using the facts below. Where does Simon live?
+Henry lives in Tokyo. Frank lives in Miami. Simon lives in Dallas. Emma lives in Paris. Mark lives in Rome. Anna lives in Dublin. Laura lives in Athens. Ben lives in Moscow. Tina lives in Vienna.",0,Tina lives in Vienna.,62,0
+10,4,Dallas,"Answer the question using the facts below. Where does Simon live?
+Henry lives in Tokyo. Frank lives in Miami. Emma lives in Paris. Simon lives in Dallas. Mark lives in Rome. Anna lives in Dublin. Laura lives in Athens. Ben lives in Moscow. Tina lives in Vienna.",0,Tina lives in Vienna.,62,0
+10,5,Dallas,"Answer the question using the facts below. Where does Simon live?
+Henry lives in Tokyo. Frank lives in Miami. Emma lives in Paris. Mark lives in Rome. Simon lives in Dallas. Anna lives in Dublin. Laura lives in Athens. Ben lives in Moscow. Tina lives in Vienna.",0,Tina lives in Vienna.,62,0
+10,6,Dallas,"Answer the question using the facts below. Where does Simon live?
+Henry lives in Tokyo. Frank lives in Miami. Emma lives in Paris. Mark lives in Rome. Anna lives in Dublin. Simon lives in Dallas. Laura lives in Athens. Ben lives in Moscow. Tina lives in Vienna.",0,Tina lives in Vienna.,62,0
+10,7,Dallas,"Answer the question using the facts below. Where does Simon live?
+Henry lives in Tokyo. Frank lives in Miami. Emma lives in Paris. Mark lives in Rome. Anna lives in Dublin. Laura lives in Athens. Simon lives in Dallas. Ben lives in Moscow. Tina lives in Vienna.",0,Tina lives in Vienna.,62,0
+10,8,Dallas,"Answer the question using the facts below. Where does Simon live?
+Henry lives in Tokyo. Frank lives in Miami. Emma lives in Paris. Mark lives in Rome. Anna lives in Dublin. Laura lives in Athens. Ben lives in Moscow. Simon lives in Dallas. Tina lives in Vienna.",0,Tina lives in Vienna.,62,0
+10,9,Dallas,"Answer the question using the facts below. Where does Simon live?
+Henry lives in Tokyo. Frank lives in Miami. Emma lives in Paris. Mark lives in Rome. Anna lives in Dublin. Laura lives in Athens. Ben lives in Moscow. Tina lives in Vienna. Simon lives in Dallas.",1,Dallas,62,1
+11,1,Oslo,"Answer the question using the facts below. Where does Anna live?
+Anna lives in Oslo. Laura lives in Madrid. Paula lives in Berlin. Ben lives in Cairo. Clara lives in Vienna. Grace lives in Rome. Simon lives in Dublin. Julia lives in Sydney. David lives in Boston.",0,Julia lives in Sydney,61,0
+11,2,Oslo,"Answer the question using the facts below. Where does Anna live?
+Laura lives in Madrid. Anna lives in Oslo. Paula lives in Berlin. Ben lives in Cairo. Clara lives in Vienna. Grace lives in Rome. Simon lives in Dublin. Julia lives in Sydney. David lives in Boston.",0,Julia lives in Sydney.,61,0
+11,3,Oslo,"Answer the question using the facts below. Where does Anna live?
+Laura lives in Madrid. Paula lives in Berlin. Anna lives in Oslo. Ben lives in Cairo. Clara lives in Vienna. Grace lives in Rome. Simon lives in Dublin. Julia lives in Sydney. David lives in Boston.",0,Julia lives in Sydney.,61,0
+11,4,Oslo,"Answer the question using the facts below. Where does Anna live?
+Laura lives in Madrid. Paula lives in Berlin. Ben lives in Cairo. Anna lives in Oslo. Clara lives in Vienna. Grace lives in Rome. Simon lives in Dublin. Julia lives in Sydney. David lives in Boston.",0,Julia lives in Sydney.,61,0
+11,5,Oslo,"Answer the question using the facts below. Where does Anna live?
+Laura lives in Madrid. Paula lives in Berlin. Ben lives in Cairo. Clara lives in Vienna. Anna lives in Oslo. Grace lives in Rome. Simon lives in Dublin. Julia lives in Sydney. David lives in Boston.",0,Julia lives in Sydney.,61,0
+11,6,Oslo,"Answer the question using the facts below. Where does Anna live?
+Laura lives in Madrid. Paula lives in Berlin. Ben lives in Cairo. Clara lives in Vienna. Grace lives in Rome. Anna lives in Oslo. Simon lives in Dublin. Julia lives in Sydney. David lives in Boston.",0,Julia lives in Sydney.,61,0
+11,7,Oslo,"Answer the question using the facts below. Where does Anna live?
+Laura lives in Madrid. Paula lives in Berlin. Ben lives in Cairo. Clara lives in Vienna. Grace lives in Rome. Simon lives in Dublin. Anna lives in Oslo. Julia lives in Sydney. David lives in Boston.",0,Julia lives in Sydney.,61,0
+11,8,Oslo,"Answer the question using the facts below. Where does Anna live?
+Laura lives in Madrid. Paula lives in Berlin. Ben lives in Cairo. Clara lives in Vienna. Grace lives in Rome. Simon lives in Dublin. Julia lives in Sydney. Anna lives in Oslo. David lives in Boston.",0,Julia lives in London.,61,0
+11,9,Oslo,"Answer the question using the facts below. Where does Anna live?
+Laura lives in Madrid. Paula lives in Berlin. Ben lives in Cairo. Clara lives in Vienna. Grace lives in Rome. Simon lives in Dublin. Julia lives in Sydney. David lives in Boston. Anna lives in Oslo.",1,Anna lives in Oslo.,61,0
+12,1,Paris,"Answer the question using the facts below. Where does David live?
+David lives in Paris. Laura lives in Athens. Simon lives in Rome. Emma lives in Madrid. Henry lives in Moscow. Anna lives in Boston. Clara lives in Lisbon. Nora lives in Dublin. Oscar lives in London.",0,London,63,0
+12,2,Paris,"Answer the question using the facts below. Where does David live?
+Laura lives in Athens. David lives in Paris. Simon lives in Rome. Emma lives in Madrid. Henry lives in Moscow. Anna lives in Boston. Clara lives in Lisbon. Nora lives in Dublin. Oscar lives in London.",0,London,63,0
+12,3,Paris,"Answer the question using the facts below. Where does David live?
+Laura lives in Athens. Simon lives in Rome. David lives in Paris. Emma lives in Madrid. Henry lives in Moscow. Anna lives in Boston. Clara lives in Lisbon. Nora lives in Dublin. Oscar lives in London.",0,London,63,0
+12,4,Paris,"Answer the question using the facts below. Where does David live?
+Laura lives in Athens. Simon lives in Rome. Emma lives in Madrid. David lives in Paris. Henry lives in Moscow. Anna lives in Boston. Clara lives in Lisbon. Nora lives in Dublin. Oscar lives in London.",0,London,63,0
+12,5,Paris,"Answer the question using the facts below. Where does David live?
+Laura lives in Athens. Simon lives in Rome. Emma lives in Madrid. Henry lives in Moscow. David lives in Paris. Anna lives in Boston. Clara lives in Lisbon. Nora lives in Dublin. Oscar lives in London.",0,London,63,0
+12,6,Paris,"Answer the question using the facts below. Where does David live?
+Laura lives in Athens. Simon lives in Rome. Emma lives in Madrid. Henry lives in Moscow. Anna lives in Boston. David lives in Paris. Clara lives in Lisbon. Nora lives in Dublin. Oscar lives in London.",0,London,63,0
+12,7,Paris,"Answer the question using the facts below. Where does David live?
+Laura lives in Athens. Simon lives in Rome. Emma lives in Madrid. Henry lives in Moscow. Anna lives in Boston. Clara lives in Lisbon. David lives in Paris. Nora lives in Dublin. Oscar lives in London.",0,London,63,0
+12,8,Paris,"Answer the question using the facts below. Where does David live?
+Laura lives in Athens. Simon lives in Rome. Emma lives in Madrid. Henry lives in Moscow. Anna lives in Boston. Clara lives in Lisbon. Nora lives in Dublin. David lives in Paris. Oscar lives in London.",0,Oscar lives in London.,63,0
+12,9,Paris,"Answer the question using the facts below. Where does David live?
+Laura lives in Athens. Simon lives in Rome. Emma lives in Madrid. Henry lives in Moscow. Anna lives in Boston. Clara lives in Lisbon. Nora lives in Dublin. Oscar lives in London. David lives in Paris.",1,Paris,63,1
+13,1,Dublin,"Answer the question using the facts below. Where does Henry live?
+Henry lives in Dublin. Tina lives in London. Clara lives in Denver. Mark lives in Paris. David lives in Lisbon. Anna lives in Tokyo. Oscar lives in Sydney. Grace lives in Miami. Julia lives in Berlin.",0,Julia lives in Berlin,61,0
+13,2,Dublin,"Answer the question using the facts below. Where does Henry live?
+Tina lives in London. Henry lives in Dublin. Clara lives in Denver. Mark lives in Paris. David lives in Lisbon. Anna lives in Tokyo. Oscar lives in Sydney. Grace lives in Miami. Julia lives in Berlin.",0,Julia lives in Berlin,61,0
+13,3,Dublin,"Answer the question using the facts below. Where does Henry live?
+Tina lives in London. Clara lives in Denver. Henry lives in Dublin. Mark lives in Paris. David lives in Lisbon. Anna lives in Tokyo. Oscar lives in Sydney. Grace lives in Miami. Julia lives in Berlin.",0,Julia lives in Berlin,61,0
+13,4,Dublin,"Answer the question using the facts below. Where does Henry live?
+Tina lives in London. Clara lives in Denver. Mark lives in Paris. Henry lives in Dublin. David lives in Lisbon. Anna lives in Tokyo. Oscar lives in Sydney. Grace lives in Miami. Julia lives in Berlin.",0,Julia lives in Berlin,61,0
+13,5,Dublin,"Answer the question using the facts below. Where does Henry live?
+Tina lives in London. Clara lives in Denver. Mark lives in Paris. David lives in Lisbon. Henry lives in Dublin. Anna lives in Tokyo. Oscar lives in Sydney. Grace lives in Miami. Julia lives in Berlin.",0,Julia lives in Berlin,61,0
+13,6,Dublin,"Answer the question using the facts below. Where does Henry live?
+Tina lives in London. Clara lives in Denver. Mark lives in Paris. David lives in Lisbon. Anna lives in Tokyo. Henry lives in Dublin. Oscar lives in Sydney. Grace lives in Miami. Julia lives in Berlin.",0,Julia lives in Berlin,61,0
+13,7,Dublin,"Answer the question using the facts below. Where does Henry live?
+Tina lives in London. Clara lives in Denver. Mark lives in Paris. David lives in Lisbon. Anna lives in Tokyo. Oscar lives in Sydney. Henry lives in Dublin. Grace lives in Miami. Julia lives in Berlin.",0,Julia lives in Berlin,61,0
+13,8,Dublin,"Answer the question using the facts below. Where does Henry live?
+Tina lives in London. Clara lives in Denver. Mark lives in Paris. David lives in Lisbon. Anna lives in Tokyo. Oscar lives in Sydney. Grace lives in Miami. Henry lives in Dublin. Julia lives in Berlin.",0,Julia lives in Berlin.,61,0
+13,9,Dublin,"Answer the question using the facts below. Where does Henry live?
+Tina lives in London. Clara lives in Denver. Mark lives in Paris. David lives in Lisbon. Anna lives in Tokyo. Oscar lives in Sydney. Grace lives in Miami. Julia lives in Berlin. Henry lives in Dublin.",1,Henry lives in Dublin.,61,0
+14,1,Sydney,"Answer the question using the facts below. Where does Henry live?
+Henry lives in Sydney. Emma lives in Oslo. Paula lives in London. Oscar lives in Vienna. Simon lives in Dallas. Anna lives in Moscow. Laura lives in Paris. David lives in Berlin. Grace lives in Lisbon.",1,Henry lives in Sydney.,60,0
+14,2,Sydney,"Answer the question using the facts below. Where does Henry live?
+Emma lives in Oslo. Henry lives in Sydney. Paula lives in London. Oscar lives in Vienna. Simon lives in Dallas. Anna lives in Moscow. Laura lives in Paris. David lives in Berlin. Grace lives in Lisbon.",1,Henry lives in Sydney.,60,0
+14,3,Sydney,"Answer the question using the facts below. Where does Henry live?
+Emma lives in Oslo. Paula lives in London. Henry lives in Sydney. Oscar lives in Vienna. Simon lives in Dallas. Anna lives in Moscow. Laura lives in Paris. David lives in Berlin. Grace lives in Lisbon.",1,Henry lives in Sydney.,60,0
+14,4,Sydney,"Answer the question using the facts below. Where does Henry live?
+Emma lives in Oslo. Paula lives in London. Oscar lives in Vienna. Henry lives in Sydney. Simon lives in Dallas. Anna lives in Moscow. Laura lives in Paris. David lives in Berlin. Grace lives in Lisbon.",1,Henry lives in Sydney.,60,0
+14,5,Sydney,"Answer the question using the facts below. Where does Henry live?
+Emma lives in Oslo. Paula lives in London. Oscar lives in Vienna. Simon lives in Dallas. Henry lives in Sydney. Anna lives in Moscow. Laura lives in Paris. David lives in Berlin. Grace lives in Lisbon.",0,Henry lives in London.,60,0
+14,6,Sydney,"Answer the question using the facts below. Where does Henry live?
+Emma lives in Oslo. Paula lives in London. Oscar lives in Vienna. Simon lives in Dallas. Anna lives in Moscow. Henry lives in Sydney. Laura lives in Paris. David lives in Berlin. Grace lives in Lisbon.",0,Julia lives in London.,60,0
+14,7,Sydney,"Answer the question using the facts below. Where does Henry live?
+Emma lives in Oslo. Paula lives in London. Oscar lives in Vienna. Simon lives in Dallas. Anna lives in Moscow. Laura lives in Paris. Henry lives in Sydney. David lives in Berlin. Grace lives in Lisbon.",0,David lives in Berlin.,60,0
+14,8,Sydney,"Answer the question using the facts below. Where does Henry live?
+Emma lives in Oslo. Paula lives in London. Oscar lives in Vienna. Simon lives in Dallas. Anna lives in Moscow. Laura lives in Paris. David lives in Berlin. Henry lives in Sydney. Grace lives in Lisbon.",0,Grace lives in Lisbon,60,0
+14,9,Sydney,"Answer the question using the facts below. Where does Henry live?
+Emma lives in Oslo. Paula lives in London. Oscar lives in Vienna. Simon lives in Dallas. Anna lives in Moscow. Laura lives in Paris. David lives in Berlin. Grace lives in Lisbon. Henry lives in Sydney.",1,Sydney,60,1
+15,1,Sydney,"Answer the question using the facts below. Where does Grace live?
+Grace lives in Sydney. Julia lives in Lisbon. Laura lives in London. Henry lives in Rome. Tina lives in Tokyo. Frank lives in Cairo. Oscar lives in Denver. David lives in Dallas. Simon lives in Dublin.",0,Julia lives in Lisbon. Julia lives in London. Henry lives,60,0
+15,2,Sydney,"Answer the question using the facts below. Where does Grace live?
+Julia lives in Lisbon. Grace lives in Sydney. Laura lives in London. Henry lives in Rome. Tina lives in Tokyo. Frank lives in Cairo. Oscar lives in Denver. David lives in Dallas. Simon lives in Dublin.",0,Julia lives in Lisbon.,60,0
+15,3,Sydney,"Answer the question using the facts below. Where does Grace live?
+Julia lives in Lisbon. Laura lives in London. Grace lives in Sydney. Henry lives in Rome. Tina lives in Tokyo. Frank lives in Cairo. Oscar lives in Denver. David lives in Dallas. Simon lives in Dublin.",0,Julia lives in Lisbon. Julia lives in London. Julia lives,60,0
+15,4,Sydney,"Answer the question using the facts below. Where does Grace live?
+Julia lives in Lisbon. Laura lives in London. Henry lives in Rome. Grace lives in Sydney. Tina lives in Tokyo. Frank lives in Cairo. Oscar lives in Denver. David lives in Dallas. Simon lives in Dublin.",0,Julia lives in Lisbon. Julia lives in London. Henry lives,60,0
+15,5,Sydney,"Answer the question using the facts below. Where does Grace live?
+Julia lives in Lisbon. Laura lives in London. Henry lives in Rome. Tina lives in Tokyo. Grace lives in Sydney. Frank lives in Cairo. Oscar lives in Denver. David lives in Dallas. Simon lives in Dublin.",0,Julia lives in Lisbon. Julia lives in London. Henry lives,60,0
+15,6,Sydney,"Answer the question using the facts below. Where does Grace live?
+Julia lives in Lisbon. Laura lives in London. Henry lives in Rome. Tina lives in Tokyo. Frank lives in Cairo. Grace lives in Sydney. Oscar lives in Denver. David lives in Dallas. Simon lives in Dublin.",0,Julia lives in Lisbon. Julia lives in London. Henry lives,60,0
+15,7,Sydney,"Answer the question using the facts below. Where does Grace live?
+Julia lives in Lisbon. Laura lives in London. Henry lives in Rome. Tina lives in Tokyo. Frank lives in Cairo. Oscar lives in Denver. Grace lives in Sydney. David lives in Dallas. Simon lives in Dublin.",0,Julia lives in Lisbon. Julia lives in London. Henry lives,60,0
+15,8,Sydney,"Answer the question using the facts below. Where does Grace live?
+Julia lives in Lisbon. Laura lives in London. Henry lives in Rome. Tina lives in Tokyo. Frank lives in Cairo. Oscar lives in Denver. David lives in Dallas. Grace lives in Sydney. Simon lives in Dublin.",0,Julia lives in Lisbon. Julia lives in London. Henry lives,60,0
+15,9,Sydney,"Answer the question using the facts below. Where does Grace live?
+Julia lives in Lisbon. Laura lives in London. Henry lives in Rome. Tina lives in Tokyo. Frank lives in Cairo. Oscar lives in Denver. David lives in Dallas. Simon lives in Dublin. Grace lives in Sydney.",1,Sydney,60,1
+16,1,Dallas,"Answer the question using the facts below. Where does Ben live?
+Ben lives in Dallas. Mark lives in Boston. Paula lives in Denver. Emma lives in Madrid. Henry lives in Tokyo. Nora lives in Moscow. Anna lives in Sydney. Kevin lives in Oslo. Clara lives in Miami.",0,Clara lives in Miami.,62,0
+16,2,Dallas,"Answer the question using the facts below. Where does Ben live?
+Mark lives in Boston. Ben lives in Dallas. Paula lives in Denver. Emma lives in Madrid. Henry lives in Tokyo. Nora lives in Moscow. Anna lives in Sydney. Kevin lives in Oslo. Clara lives in Miami.",0,Clara lives in Miami.,62,0
+16,3,Dallas,"Answer the question using the facts below. Where does Ben live?
+Mark lives in Boston. Paula lives in Denver. Ben lives in Dallas. Emma lives in Madrid. Henry lives in Tokyo. Nora lives in Moscow. Anna lives in Sydney. Kevin lives in Oslo. Clara lives in Miami.",0,Clara lives in Miami.,62,0
+16,4,Dallas,"Answer the question using the facts below. Where does Ben live?
+Mark lives in Boston. Paula lives in Denver. Emma lives in Madrid. Ben lives in Dallas. Henry lives in Tokyo. Nora lives in Moscow. Anna lives in Sydney. Kevin lives in Oslo. Clara lives in Miami.",0,Clara lives in Miami.,62,0
+16,5,Dallas,"Answer the question using the facts below. Where does Ben live?
+Mark lives in Boston. Paula lives in Denver. Emma lives in Madrid. Henry lives in Tokyo. Ben lives in Dallas. Nora lives in Moscow. Anna lives in Sydney. Kevin lives in Oslo. Clara lives in Miami.",0,Clara lives in Miami.,62,0
+16,6,Dallas,"Answer the question using the facts below. Where does Ben live?
+Mark lives in Boston. Paula lives in Denver. Emma lives in Madrid. Henry lives in Tokyo. Nora lives in Moscow. Ben lives in Dallas. Anna lives in Sydney. Kevin lives in Oslo. Clara lives in Miami.",0,Clara lives in Miami.,62,0
+16,7,Dallas,"Answer the question using the facts below. Where does Ben live?
+Mark lives in Boston. Paula lives in Denver. Emma lives in Madrid. Henry lives in Tokyo. Nora lives in Moscow. Anna lives in Sydney. Ben lives in Dallas. Kevin lives in Oslo. Clara lives in Miami.",0,Clara lives in Miami.,62,0
+16,8,Dallas,"Answer the question using the facts below. Where does Ben live?
+Mark lives in Boston. Paula lives in Denver. Emma lives in Madrid. Henry lives in Tokyo. Nora lives in Moscow. Anna lives in Sydney. Kevin lives in Oslo. Ben lives in Dallas. Clara lives in Miami.",0,Clara lives in Miami.,62,0
+16,9,Dallas,"Answer the question using the facts below. Where does Ben live?
+Mark lives in Boston. Paula lives in Denver. Emma lives in Madrid. Henry lives in Tokyo. Nora lives in Moscow. Anna lives in Sydney. Kevin lives in Oslo. Clara lives in Miami. Ben lives in Dallas.",1,Dallas,62,1
+17,1,Denver,"Answer the question using the facts below. Where does Julia live?
+Julia lives in Denver. Nora lives in Sydney. Oscar lives in Moscow. David lives in Paris. Grace lives in Rome. Simon lives in Berlin. Ben lives in Lisbon. Kevin lives in Tokyo. Anna lives in Madrid.",0,Anna lives in Madrid.,60,0
+17,2,Denver,"Answer the question using the facts below. Where does Julia live?
+Nora lives in Sydney. Julia lives in Denver. Oscar lives in Moscow. David lives in Paris. Grace lives in Rome. Simon lives in Berlin. Ben lives in Lisbon. Kevin lives in Tokyo. Anna lives in Madrid.",0,Julia lives in New York.,60,0
+17,3,Denver,"Answer the question using the facts below. Where does Julia live?
+Nora lives in Sydney. Oscar lives in Moscow. Julia lives in Denver. David lives in Paris. Grace lives in Rome. Simon lives in Berlin. Ben lives in Lisbon. Kevin lives in Tokyo. Anna lives in Madrid.",0,Julia lives in London.,60,0
+17,4,Denver,"Answer the question using the facts below. Where does Julia live?
+Nora lives in Sydney. Oscar lives in Moscow. David lives in Paris. Julia lives in Denver. Grace lives in Rome. Simon lives in Berlin. Ben lives in Lisbon. Kevin lives in Tokyo. Anna lives in Madrid.",0,Julia lives in London.,60,0
+17,5,Denver,"Answer the question using the facts below. Where does Julia live?
+Nora lives in Sydney. Oscar lives in Moscow. David lives in Paris. Grace lives in Rome. Julia lives in Denver. Simon lives in Berlin. Ben lives in Lisbon. Kevin lives in Tokyo. Anna lives in Madrid.",0,Julia lives in London.,60,0
+17,6,Denver,"Answer the question using the facts below. Where does Julia live?
+Nora lives in Sydney. Oscar lives in Moscow. David lives in Paris. Grace lives in Rome. Simon lives in Berlin. Julia lives in Denver. Ben lives in Lisbon. Kevin lives in Tokyo. Anna lives in Madrid.",0,Julia lives in London.,60,0
+17,7,Denver,"Answer the question using the facts below. Where does Julia live?
+Nora lives in Sydney. Oscar lives in Moscow. David lives in Paris. Grace lives in Rome. Simon lives in Berlin. Ben lives in Lisbon. Julia lives in Denver. Kevin lives in Tokyo. Anna lives in Madrid.",0,Julia lives in Madrid.,60,0
+17,8,Denver,"Answer the question using the facts below. Where does Julia live?
+Nora lives in Sydney. Oscar lives in Moscow. David lives in Paris. Grace lives in Rome. Simon lives in Berlin. Ben lives in Lisbon. Kevin lives in Tokyo. Julia lives in Denver. Anna lives in Madrid.",0,Julia lives in Madrid.,60,0
+17,9,Denver,"Answer the question using the facts below. Where does Julia live?
+Nora lives in Sydney. Oscar lives in Moscow. David lives in Paris. Grace lives in Rome. Simon lives in Berlin. Ben lives in Lisbon. Kevin lives in Tokyo. Anna lives in Madrid. Julia lives in Denver.",1,Julia lives in Denver,60,0
+18,1,Tokyo,"Answer the question using the facts below. Where does Clara live?
+Clara lives in Tokyo. Mark lives in Dallas. Grace lives in Lisbon. Emma lives in Athens. Simon lives in Madrid. Tina lives in Boston. David lives in London. Ben lives in Cairo. Rose lives in Miami.",1,Clara lives in Tokyo,64,0
+18,2,Tokyo,"Answer the question using the facts below. Where does Clara live?
+Mark lives in Dallas. Clara lives in Tokyo. Grace lives in Lisbon. Emma lives in Athens. Simon lives in Madrid. Tina lives in Boston. David lives in London. Ben lives in Cairo. Rose lives in Miami.",1,Clara lives in Tokyo.,64,0
+18,3,Tokyo,"Answer the question using the facts below. Where does Clara live?
+Mark lives in Dallas. Grace lives in Lisbon. Clara lives in Tokyo. Emma lives in Athens. Simon lives in Madrid. Tina lives in Boston. David lives in London. Ben lives in Cairo. Rose lives in Miami.",1,Clara lives in Tokyo.,64,0
+18,4,Tokyo,"Answer the question using the facts below. Where does Clara live?
+Mark lives in Dallas. Grace lives in Lisbon. Emma lives in Athens. Clara lives in Tokyo. Simon lives in Madrid. Tina lives in Boston. David lives in London. Ben lives in Cairo. Rose lives in Miami.",1,Clara lives in Tokyo.,64,0
+18,5,Tokyo,"Answer the question using the facts below. Where does Clara live?
+Mark lives in Dallas. Grace lives in Lisbon. Emma lives in Athens. Simon lives in Madrid. Clara lives in Tokyo. Tina lives in Boston. David lives in London. Ben lives in Cairo. Rose lives in Miami.",0,Clara lives in Miami.,64,0
+18,6,Tokyo,"Answer the question using the facts below. Where does Clara live?
+Mark lives in Dallas. Grace lives in Lisbon. Emma lives in Athens. Simon lives in Madrid. Tina lives in Boston. Clara lives in Tokyo. David lives in London. Ben lives in Cairo. Rose lives in Miami.",0,Clara lives in Miami.,64,0
+18,7,Tokyo,"Answer the question using the facts below. Where does Clara live?
+Mark lives in Dallas. Grace lives in Lisbon. Emma lives in Athens. Simon lives in Madrid. Tina lives in Boston. David lives in London. Clara lives in Tokyo. Ben lives in Cairo. Rose lives in Miami.",0,Clara lives in Miami.,64,0
+18,8,Tokyo,"Answer the question using the facts below. Where does Clara live?
+Mark lives in Dallas. Grace lives in Lisbon. Emma lives in Athens. Simon lives in Madrid. Tina lives in Boston. David lives in London. Ben lives in Cairo. Clara lives in Tokyo. Rose lives in Miami.",1,Clara lives in Tokyo.,64,0
+18,9,Tokyo,"Answer the question using the facts below. Where does Clara live?
+Mark lives in Dallas. Grace lives in Lisbon. Emma lives in Athens. Simon lives in Madrid. Tina lives in Boston. David lives in London. Ben lives in Cairo. Rose lives in Miami. Clara lives in Tokyo.",1,Clara lives in Tokyo.,64,0
+19,1,Moscow,"Answer the question using the facts below. Where does Simon live?
+Simon lives in Moscow. Ben lives in Rome. Grace lives in Boston. Rose lives in Lisbon. Paula lives in Athens. Kevin lives in Dallas. Nora lives in London. Laura lives in Dublin. Frank lives in Sydney.",0,Frank lives in Sydney.,63,0
+19,2,Moscow,"Answer the question using the facts below. Where does Simon live?
+Ben lives in Rome. Simon lives in Moscow. Grace lives in Boston. Rose lives in Lisbon. Paula lives in Athens. Kevin lives in Dallas. Nora lives in London. Laura lives in Dublin. Frank lives in Sydney.",0,Frank lives in Sydney.,63,0
+19,3,Moscow,"Answer the question using the facts below. Where does Simon live?
+Ben lives in Rome. Grace lives in Boston. Simon lives in Moscow. Rose lives in Lisbon. Paula lives in Athens. Kevin lives in Dallas. Nora lives in London. Laura lives in Dublin. Frank lives in Sydney.",0,Frank lives in Sydney.,63,0
+19,4,Moscow,"Answer the question using the facts below. Where does Simon live?
+Ben lives in Rome. Grace lives in Boston. Rose lives in Lisbon. Simon lives in Moscow. Paula lives in Athens. Kevin lives in Dallas. Nora lives in London. Laura lives in Dublin. Frank lives in Sydney.",0,Frank lives in Sydney.,63,0
+19,5,Moscow,"Answer the question using the facts below. Where does Simon live?
+Ben lives in Rome. Grace lives in Boston. Rose lives in Lisbon. Paula lives in Athens. Simon lives in Moscow. Kevin lives in Dallas. Nora lives in London. Laura lives in Dublin. Frank lives in Sydney.",0,Frank lives in Sydney.,63,0
+19,6,Moscow,"Answer the question using the facts below. Where does Simon live?
+Ben lives in Rome. Grace lives in Boston. Rose lives in Lisbon. Paula lives in Athens. Kevin lives in Dallas. Simon lives in Moscow. Nora lives in London. Laura lives in Dublin. Frank lives in Sydney.",0,Frank lives in Sydney.,63,0
+19,7,Moscow,"Answer the question using the facts below. Where does Simon live?
+Ben lives in Rome. Grace lives in Boston. Rose lives in Lisbon. Paula lives in Athens. Kevin lives in Dallas. Nora lives in London. Simon lives in Moscow. Laura lives in Dublin. Frank lives in Sydney.",0,Frank lives in Sydney.,63,0
+19,8,Moscow,"Answer the question using the facts below. Where does Simon live?
+Ben lives in Rome. Grace lives in Boston. Rose lives in Lisbon. Paula lives in Athens. Kevin lives in Dallas. Nora lives in London. Laura lives in Dublin. Simon lives in Moscow. Frank lives in Sydney.",0,Frank lives in Sydney.,63,0
+19,9,Moscow,"Answer the question using the facts below. Where does Simon live?
+Ben lives in Rome. Grace lives in Boston. Rose lives in Lisbon. Paula lives in Athens. Kevin lives in Dallas. Nora lives in London. Laura lives in Dublin. Frank lives in Sydney. Simon lives in Moscow.",0,Frank lives in Sydney.,63,0
+20,1,Boston,"Answer the question using the facts below. Where does Anna live?
+Anna lives in Boston. Clara lives in Oslo. Simon lives in Dallas. David lives in Berlin. Ben lives in Vienna. Laura lives in London. Mark lives in Miami. Julia lives in Athens. Frank lives in Sydney.",0,Julia lives in Athens.,62,0
+20,2,Boston,"Answer the question using the facts below. Where does Anna live?
+Clara lives in Oslo. Anna lives in Boston. Simon lives in Dallas. David lives in Berlin. Ben lives in Vienna. Laura lives in London. Mark lives in Miami. Julia lives in Athens. Frank lives in Sydney.",0,Julia lives in Athens.,62,0
+20,3,Boston,"Answer the question using the facts below. Where does Anna live?
+Clara lives in Oslo. Simon lives in Dallas. Anna lives in Boston. David lives in Berlin. Ben lives in Vienna. Laura lives in London. Mark lives in Miami. Julia lives in Athens. Frank lives in Sydney.",0,Julia lives in Athens.,62,0
+20,4,Boston,"Answer the question using the facts below. Where does Anna live?
+Clara lives in Oslo. Simon lives in Dallas. David lives in Berlin. Anna lives in Boston. Ben lives in Vienna. Laura lives in London. Mark lives in Miami. Julia lives in Athens. Frank lives in Sydney.",0,Julia lives in Athens.,62,0
+20,5,Boston,"Answer the question using the facts below. Where does Anna live?
+Clara lives in Oslo. Simon lives in Dallas. David lives in Berlin. Ben lives in Vienna. Anna lives in Boston. Laura lives in London. Mark lives in Miami. Julia lives in Athens. Frank lives in Sydney.",0,Julia lives in Athens.,62,0
+20,6,Boston,"Answer the question using the facts below. Where does Anna live?
+Clara lives in Oslo. Simon lives in Dallas. David lives in Berlin. Ben lives in Vienna. Laura lives in London. Anna lives in Boston. Mark lives in Miami. Julia lives in Athens. Frank lives in Sydney.",0,Julia lives in Athens.,62,0
+20,7,Boston,"Answer the question using the facts below. Where does Anna live?
+Clara lives in Oslo. Simon lives in Dallas. David lives in Berlin. Ben lives in Vienna. Laura lives in London. Mark lives in Miami. Anna lives in Boston. Julia lives in Athens. Frank lives in Sydney.",0,Julia lives in Athens.,62,0
+20,8,Boston,"Answer the question using the facts below. Where does Anna live?
+Clara lives in Oslo. Simon lives in Dallas. David lives in Berlin. Ben lives in Vienna. Laura lives in London. Mark lives in Miami. Julia lives in Athens. Anna lives in Boston. Frank lives in Sydney.",0,Frank lives in Sydney.,62,0
+20,9,Boston,"Answer the question using the facts below. Where does Anna live?
+Clara lives in Oslo. Simon lives in Dallas. David lives in Berlin. Ben lives in Vienna. Laura lives in London. Mark lives in Miami. Julia lives in Athens. Frank lives in Sydney. Anna lives in Boston.",1,Anna lives in Boston.,62,0
+21,1,London,"Answer the question using the facts below. Where does Clara live?
+Clara lives in London. Nora lives in Oslo. Oscar lives in Lisbon. Mark lives in Boston. Ben lives in Madrid. Kevin lives in Tokyo. Tina lives in Moscow. Emma lives in Denver. David lives in Berlin.",1,Clara lives in London,63,0
+21,2,London,"Answer the question using the facts below. Where does Clara live?
+Nora lives in Oslo. Clara lives in London. Oscar lives in Lisbon. Mark lives in Boston. Ben lives in Madrid. Kevin lives in Tokyo. Tina lives in Moscow. Emma lives in Denver. David lives in Berlin.",1,Clara lives in London,63,0
+21,3,London,"Answer the question using the facts below. Where does Clara live?
+Nora lives in Oslo. Oscar lives in Lisbon. Clara lives in London. Mark lives in Boston. Ben lives in Madrid. Kevin lives in Tokyo. Tina lives in Moscow. Emma lives in Denver. David lives in Berlin.",1,Clara lives in London.,63,0
+21,4,London,"Answer the question using the facts below. Where does Clara live?
+Nora lives in Oslo. Oscar lives in Lisbon. Mark lives in Boston. Clara lives in London. Ben lives in Madrid. Kevin lives in Tokyo. Tina lives in Moscow. Emma lives in Denver. David lives in Berlin.",1,Clara lives in London.,63,0
+21,5,London,"Answer the question using the facts below. Where does Clara live?
+Nora lives in Oslo. Oscar lives in Lisbon. Mark lives in Boston. Ben lives in Madrid. Clara lives in London. Kevin lives in Tokyo. Tina lives in Moscow. Emma lives in Denver. David lives in Berlin.",1,Clara lives in London.,63,0
+21,6,London,"Answer the question using the facts below. Where does Clara live?
+Nora lives in Oslo. Oscar lives in Lisbon. Mark lives in Boston. Ben lives in Madrid. Kevin lives in Tokyo. Clara lives in London. Tina lives in Moscow. Emma lives in Denver. David lives in Berlin.",1,Clara lives in London.,63,0
+21,7,London,"Answer the question using the facts below. Where does Clara live?
+Nora lives in Oslo. Oscar lives in Lisbon. Mark lives in Boston. Ben lives in Madrid. Kevin lives in Tokyo. Tina lives in Moscow. Clara lives in London. Emma lives in Denver. David lives in Berlin.",1,Clara lives in London.,63,0
+21,8,London,"Answer the question using the facts below. Where does Clara live?
+Nora lives in Oslo. Oscar lives in Lisbon. Mark lives in Boston. Ben lives in Madrid. Kevin lives in Tokyo. Tina lives in Moscow. Emma lives in Denver. Clara lives in London. David lives in Berlin.",1,Clara lives in London,63,0
+21,9,London,"Answer the question using the facts below. Where does Clara live?
+Nora lives in Oslo. Oscar lives in Lisbon. Mark lives in Boston. Ben lives in Madrid. Kevin lives in Tokyo. Tina lives in Moscow. Emma lives in Denver. David lives in Berlin. Clara lives in London.",1,London,63,1
+22,1,Athens,"Answer the question using the facts below. Where does Clara live?
+Clara lives in Athens. Nora lives in Tokyo. Laura lives in Boston. Henry lives in London. Frank lives in Rome. Tina lives in Vienna. Rose lives in Berlin. Simon lives in Dallas. Emma lives in Paris.",1,Clara lives in Athens.,65,0
+22,2,Athens,"Answer the question using the facts below. Where does Clara live?
+Nora lives in Tokyo. Clara lives in Athens. Laura lives in Boston. Henry lives in London. Frank lives in Rome. Tina lives in Vienna. Rose lives in Berlin. Simon lives in Dallas. Emma lives in Paris.",1,Clara lives in Athens.,65,0
+22,3,Athens,"Answer the question using the facts below. Where does Clara live?
+Nora lives in Tokyo. Laura lives in Boston. Clara lives in Athens. Henry lives in London. Frank lives in Rome. Tina lives in Vienna. Rose lives in Berlin. Simon lives in Dallas. Emma lives in Paris.",1,Clara lives in Athens.,65,0
+22,4,Athens,"Answer the question using the facts below. Where does Clara live?
+Nora lives in Tokyo. Laura lives in Boston. Henry lives in London. Clara lives in Athens. Frank lives in Rome. Tina lives in Vienna. Rose lives in Berlin. Simon lives in Dallas. Emma lives in Paris.",0,Clara lives in Paris.,65,0
+22,5,Athens,"Answer the question using the facts below. Where does Clara live?
+Nora lives in Tokyo. Laura lives in Boston. Henry lives in London. Frank lives in Rome. Clara lives in Athens. Tina lives in Vienna. Rose lives in Berlin. Simon lives in Dallas. Emma lives in Paris.",0,Clara lives in Paris.,65,0
+22,6,Athens,"Answer the question using the facts below. Where does Clara live?
+Nora lives in Tokyo. Laura lives in Boston. Henry lives in London. Frank lives in Rome. Tina lives in Vienna. Clara lives in Athens. Rose lives in Berlin. Simon lives in Dallas. Emma lives in Paris.",0,Clara lives in Paris.,65,0
+22,7,Athens,"Answer the question using the facts below. Where does Clara live?
+Nora lives in Tokyo. Laura lives in Boston. Henry lives in London. Frank lives in Rome. Tina lives in Vienna. Rose lives in Berlin. Clara lives in Athens. Simon lives in Dallas. Emma lives in Paris.",0,Clara lives in Paris.,65,0
+22,8,Athens,"Answer the question using the facts below. Where does Clara live?
+Nora lives in Tokyo. Laura lives in Boston. Henry lives in London. Frank lives in Rome. Tina lives in Vienna. Rose lives in Berlin. Simon lives in Dallas. Clara lives in Athens. Emma lives in Paris.",0,Clara lives in Paris.,65,0
+22,9,Athens,"Answer the question using the facts below. Where does Clara live?
+Nora lives in Tokyo. Laura lives in Boston. Henry lives in London. Frank lives in Rome. Tina lives in Vienna. Rose lives in Berlin. Simon lives in Dallas. Emma lives in Paris. Clara lives in Athens.",1,Athens,65,1
+23,1,Boston,"Answer the question using the facts below. Where does Mark live?
+Mark lives in Boston. Simon lives in Berlin. Tina lives in Lisbon. Grace lives in Moscow. Paula lives in Miami. Ben lives in Dallas. Clara lives in Sydney. Anna lives in Vienna. Laura lives in Madrid.",1,Mark lives in Boston,62,0
+23,2,Boston,"Answer the question using the facts below. Where does Mark live?
+Simon lives in Berlin. Mark lives in Boston. Tina lives in Lisbon. Grace lives in Moscow. Paula lives in Miami. Ben lives in Dallas. Clara lives in Sydney. Anna lives in Vienna. Laura lives in Madrid.",1,Mark lives in Boston.,62,0
+23,3,Boston,"Answer the question using the facts below. Where does Mark live?
+Simon lives in Berlin. Tina lives in Lisbon. Mark lives in Boston. Grace lives in Moscow. Paula lives in Miami. Ben lives in Dallas. Clara lives in Sydney. Anna lives in Vienna. Laura lives in Madrid.",0,Mark lives in Berlin.,62,0
+23,4,Boston,"Answer the question using the facts below. Where does Mark live?
+Simon lives in Berlin. Tina lives in Lisbon. Grace lives in Moscow. Mark lives in Boston. Paula lives in Miami. Ben lives in Dallas. Clara lives in Sydney. Anna lives in Vienna. Laura lives in Madrid.",0,Mark lives in Berlin.,62,0
+23,5,Boston,"Answer the question using the facts below. Where does Mark live?
+Simon lives in Berlin. Tina lives in Lisbon. Grace lives in Moscow. Paula lives in Miami. Mark lives in Boston. Ben lives in Dallas. Clara lives in Sydney. Anna lives in Vienna. Laura lives in Madrid.",0,Mark lives in Berlin.,62,0
+23,6,Boston,"Answer the question using the facts below. Where does Mark live?
+Simon lives in Berlin. Tina lives in Lisbon. Grace lives in Moscow. Paula lives in Miami. Ben lives in Dallas. Mark lives in Boston. Clara lives in Sydney. Anna lives in Vienna. Laura lives in Madrid.",0,Clara lives in Madrid.,62,0
+23,7,Boston,"Answer the question using the facts below. Where does Mark live?
+Simon lives in Berlin. Tina lives in Lisbon. Grace lives in Moscow. Paula lives in Miami. Ben lives in Dallas. Clara lives in Sydney. Mark lives in Boston. Anna lives in Vienna. Laura lives in Madrid.",0,Mark lives in Berlin.,62,0
+23,8,Boston,"Answer the question using the facts below. Where does Mark live?
+Simon lives in Berlin. Tina lives in Lisbon. Grace lives in Moscow. Paula lives in Miami. Ben lives in Dallas. Clara lives in Sydney. Anna lives in Vienna. Mark lives in Boston. Laura lives in Madrid.",1,Mark lives in Boston.,62,0
+23,9,Boston,"Answer the question using the facts below. Where does Mark live?
+Simon lives in Berlin. Tina lives in Lisbon. Grace lives in Moscow. Paula lives in Miami. Ben lives in Dallas. Clara lives in Sydney. Anna lives in Vienna. Laura lives in Madrid. Mark lives in Boston.",1,Mark lives in Boston.,62,0
+24,1,Sydney,"Answer the question using the facts below. Where does Grace live?
+Grace lives in Sydney. Oscar lives in Berlin. Tina lives in Tokyo. Anna lives in Rome. Ben lives in Miami. Frank lives in Dallas. Emma lives in London. Laura lives in Moscow. Nora lives in Boston.",0,Nora lives in Boston,61,0
+24,2,Sydney,"Answer the question using the facts below. Where does Grace live?
+Oscar lives in Berlin. Grace lives in Sydney. Tina lives in Tokyo. Anna lives in Rome. Ben lives in Miami. Frank lives in Dallas. Emma lives in London. Laura lives in Moscow. Nora lives in Boston.",0,Nora lives in Boston,61,0
+24,3,Sydney,"Answer the question using the facts below. Where does Grace live?
+Oscar lives in Berlin. Tina lives in Tokyo. Grace lives in Sydney. Anna lives in Rome. Ben lives in Miami. Frank lives in Dallas. Emma lives in London. Laura lives in Moscow. Nora lives in Boston.",0,Nora lives in Boston.,61,0
+24,4,Sydney,"Answer the question using the facts below. Where does Grace live?
+Oscar lives in Berlin. Tina lives in Tokyo. Anna lives in Rome. Grace lives in Sydney. Ben lives in Miami. Frank lives in Dallas. Emma lives in London. Laura lives in Moscow. Nora lives in Boston.",0,Nora lives in Boston.,61,0
+24,5,Sydney,"Answer the question using the facts below. Where does Grace live?
+Oscar lives in Berlin. Tina lives in Tokyo. Anna lives in Rome. Ben lives in Miami. Grace lives in Sydney. Frank lives in Dallas. Emma lives in London. Laura lives in Moscow. Nora lives in Boston.",0,Nora lives in Boston,61,0
+24,6,Sydney,"Answer the question using the facts below. Where does Grace live?
+Oscar lives in Berlin. Tina lives in Tokyo. Anna lives in Rome. Ben lives in Miami. Frank lives in Dallas. Grace lives in Sydney. Emma lives in London. Laura lives in Moscow. Nora lives in Boston.",0,Nora lives in Boston.,61,0
+24,7,Sydney,"Answer the question using the facts below. Where does Grace live?
+Oscar lives in Berlin. Tina lives in Tokyo. Anna lives in Rome. Ben lives in Miami. Frank lives in Dallas. Emma lives in London. Grace lives in Sydney. Laura lives in Moscow. Nora lives in Boston.",0,Nora lives in Boston,61,0
+24,8,Sydney,"Answer the question using the facts below. Where does Grace live?
+Oscar lives in Berlin. Tina lives in Tokyo. Anna lives in Rome. Ben lives in Miami. Frank lives in Dallas. Emma lives in London. Laura lives in Moscow. Grace lives in Sydney. Nora lives in Boston.",0,Nora lives in Boston.,61,0
+24,9,Sydney,"Answer the question using the facts below. Where does Grace live?
+Oscar lives in Berlin. Tina lives in Tokyo. Anna lives in Rome. Ben lives in Miami. Frank lives in Dallas. Emma lives in London. Laura lives in Moscow. Nora lives in Boston. Grace lives in Sydney.",1,Sydney,61,1
+25,1,Oslo,"Answer the question using the facts below. Where does Anna live?
+Anna lives in Oslo. Kevin lives in Lisbon. Clara lives in Boston. Laura lives in Rome. Grace lives in Tokyo. Tina lives in London. David lives in Dublin. Simon lives in Paris. Nora lives in Vienna.",0,Nora lives in Vienna.,62,0
+25,2,Oslo,"Answer the question using the facts below. Where does Anna live?
+Kevin lives in Lisbon. Anna lives in Oslo. Clara lives in Boston. Laura lives in Rome. Grace lives in Tokyo. Tina lives in London. David lives in Dublin. Simon lives in Paris. Nora lives in Vienna.",1,Anna lives in Oslo.,62,0
+25,3,Oslo,"Answer the question using the facts below. Where does Anna live?
+Kevin lives in Lisbon. Clara lives in Boston. Anna lives in Oslo. Laura lives in Rome. Grace lives in Tokyo. Tina lives in London. David lives in Dublin. Simon lives in Paris. Nora lives in Vienna.",1,Anna lives in Oslo.,62,0
+25,4,Oslo,"Answer the question using the facts below. Where does Anna live?
+Kevin lives in Lisbon. Clara lives in Boston. Laura lives in Rome. Anna lives in Oslo. Grace lives in Tokyo. Tina lives in London. David lives in Dublin. Simon lives in Paris. Nora lives in Vienna.",1,Anna lives in Oslo.,62,0
+25,5,Oslo,"Answer the question using the facts below. Where does Anna live?
+Kevin lives in Lisbon. Clara lives in Boston. Laura lives in Rome. Grace lives in Tokyo. Anna lives in Oslo. Tina lives in London. David lives in Dublin. Simon lives in Paris. Nora lives in Vienna.",0,Anna lives in Vienna.,62,0
+25,6,Oslo,"Answer the question using the facts below. Where does Anna live?
+Kevin lives in Lisbon. Clara lives in Boston. Laura lives in Rome. Grace lives in Tokyo. Tina lives in London. Anna lives in Oslo. David lives in Dublin. Simon lives in Paris. Nora lives in Vienna.",0,Anna lives in Vienna.,62,0
+25,7,Oslo,"Answer the question using the facts below. Where does Anna live?
+Kevin lives in Lisbon. Clara lives in Boston. Laura lives in Rome. Grace lives in Tokyo. Tina lives in London. David lives in Dublin. Anna lives in Oslo. Simon lives in Paris. Nora lives in Vienna.",0,Nora lives in Vienna.,62,0
+25,8,Oslo,"Answer the question using the facts below. Where does Anna live?
+Kevin lives in Lisbon. Clara lives in Boston. Laura lives in Rome. Grace lives in Tokyo. Tina lives in London. David lives in Dublin. Simon lives in Paris. Anna lives in Oslo. Nora lives in Vienna.",0,Nora lives in Vienna.,62,0
+25,9,Oslo,"Answer the question using the facts below. Where does Anna live?
+Kevin lives in Lisbon. Clara lives in Boston. Laura lives in Rome. Grace lives in Tokyo. Tina lives in London. David lives in Dublin. Simon lives in Paris. Nora lives in Vienna. Anna lives in Oslo.",1,Anna lives in Oslo.,62,0
+26,1,Cairo,"Answer the question using the facts below. Where does Simon live?
+Simon lives in Cairo. Tina lives in Miami. Mark lives in Berlin. Emma lives in Sydney. David lives in London. Oscar lives in Tokyo. Laura lives in Lisbon. Henry lives in Rome. Julia lives in Boston.",0,Julia lives in Boston,60,0
+26,2,Cairo,"Answer the question using the facts below. Where does Simon live?
+Tina lives in Miami. Simon lives in Cairo. Mark lives in Berlin. Emma lives in Sydney. David lives in London. Oscar lives in Tokyo. Laura lives in Lisbon. Henry lives in Rome. Julia lives in Boston.",0,Julia lives in Boston,60,0
+26,3,Cairo,"Answer the question using the facts below. Where does Simon live?
+Tina lives in Miami. Mark lives in Berlin. Simon lives in Cairo. Emma lives in Sydney. David lives in London. Oscar lives in Tokyo. Laura lives in Lisbon. Henry lives in Rome. Julia lives in Boston.",0,Julia lives in Boston,60,0
+26,4,Cairo,"Answer the question using the facts below. Where does Simon live?
+Tina lives in Miami. Mark lives in Berlin. Emma lives in Sydney. Simon lives in Cairo. David lives in London. Oscar lives in Tokyo. Laura lives in Lisbon. Henry lives in Rome. Julia lives in Boston.",0,Julia lives in Boston,60,0
+26,5,Cairo,"Answer the question using the facts below. Where does Simon live?
+Tina lives in Miami. Mark lives in Berlin. Emma lives in Sydney. David lives in London. Simon lives in Cairo. Oscar lives in Tokyo. Laura lives in Lisbon. Henry lives in Rome. Julia lives in Boston.",0,Julia lives in Boston,60,0
+26,6,Cairo,"Answer the question using the facts below. Where does Simon live?
+Tina lives in Miami. Mark lives in Berlin. Emma lives in Sydney. David lives in London. Oscar lives in Tokyo. Simon lives in Cairo. Laura lives in Lisbon. Henry lives in Rome. Julia lives in Boston.",0,Julia lives in Boston.,60,0
+26,7,Cairo,"Answer the question using the facts below. Where does Simon live?
+Tina lives in Miami. Mark lives in Berlin. Emma lives in Sydney. David lives in London. Oscar lives in Tokyo. Laura lives in Lisbon. Simon lives in Cairo. Henry lives in Rome. Julia lives in Boston.",0,Julia lives in Boston.,60,0
+26,8,Cairo,"Answer the question using the facts below. Where does Simon live?
+Tina lives in Miami. Mark lives in Berlin. Emma lives in Sydney. David lives in London. Oscar lives in Tokyo. Laura lives in Lisbon. Henry lives in Rome. Simon lives in Cairo. Julia lives in Boston.",0,Julia lives in Boston.,60,0
+26,9,Cairo,"Answer the question using the facts below. Where does Simon live?
+Tina lives in Miami. Mark lives in Berlin. Emma lives in Sydney. David lives in London. Oscar lives in Tokyo. Laura lives in Lisbon. Henry lives in Rome. Julia lives in Boston. Simon lives in Cairo.",0,Julia lives in Boston.,60,0
+27,1,Dallas,"Answer the question using the facts below. Where does Grace live?
+Grace lives in Dallas. Nora lives in Vienna. Henry lives in Sydney. Rose lives in Boston. Ben lives in Tokyo. Oscar lives in Madrid. Emma lives in Miami. David lives in Cairo. Kevin lives in Oslo.",1,Grace lives in Dallas,60,0
+27,2,Dallas,"Answer the question using the facts below. Where does Grace live?
+Nora lives in Vienna. Grace lives in Dallas. Henry lives in Sydney. Rose lives in Boston. Ben lives in Tokyo. Oscar lives in Madrid. Emma lives in Miami. David lives in Cairo. Kevin lives in Oslo.",0,Kevin lives in Oslo.,60,0
+27,3,Dallas,"Answer the question using the facts below. Where does Grace live?
+Nora lives in Vienna. Henry lives in Sydney. Grace lives in Dallas. Rose lives in Boston. Ben lives in Tokyo. Oscar lives in Madrid. Emma lives in Miami. David lives in Cairo. Kevin lives in Oslo.",0,Kevin lives in Oslo.,60,0
+27,4,Dallas,"Answer the question using the facts below. Where does Grace live?
+Nora lives in Vienna. Henry lives in Sydney. Rose lives in Boston. Grace lives in Dallas. Ben lives in Tokyo. Oscar lives in Madrid. Emma lives in Miami. David lives in Cairo. Kevin lives in Oslo.",0,Kevin lives in Oslo.,60,0
+27,5,Dallas,"Answer the question using the facts below. Where does Grace live?
+Nora lives in Vienna. Henry lives in Sydney. Rose lives in Boston. Ben lives in Tokyo. Grace lives in Dallas. Oscar lives in Madrid. Emma lives in Miami. David lives in Cairo. Kevin lives in Oslo.",0,Kevin lives in Oslo.,60,0
+27,6,Dallas,"Answer the question using the facts below. Where does Grace live?
+Nora lives in Vienna. Henry lives in Sydney. Rose lives in Boston. Ben lives in Tokyo. Oscar lives in Madrid. Grace lives in Dallas. Emma lives in Miami. David lives in Cairo. Kevin lives in Oslo.",0,Kevin lives in Oslo.,60,0
+27,7,Dallas,"Answer the question using the facts below. Where does Grace live?
+Nora lives in Vienna. Henry lives in Sydney. Rose lives in Boston. Ben lives in Tokyo. Oscar lives in Madrid. Emma lives in Miami. Grace lives in Dallas. David lives in Cairo. Kevin lives in Oslo.",0,Kevin lives in Oslo.,60,0
+27,8,Dallas,"Answer the question using the facts below. Where does Grace live?
+Nora lives in Vienna. Henry lives in Sydney. Rose lives in Boston. Ben lives in Tokyo. Oscar lives in Madrid. Emma lives in Miami. David lives in Cairo. Grace lives in Dallas. Kevin lives in Oslo.",0,Kevin lives in Oslo.,60,0
+27,9,Dallas,"Answer the question using the facts below. Where does Grace live?
+Nora lives in Vienna. Henry lives in Sydney. Rose lives in Boston. Ben lives in Tokyo. Oscar lives in Madrid. Emma lives in Miami. David lives in Cairo. Kevin lives in Oslo. Grace lives in Dallas.",1,Dallas,60,1
+28,1,Madrid,"Answer the question using the facts below. Where does Ben live?
+Ben lives in Madrid. David lives in Rome. Julia lives in Dallas. Anna lives in Vienna. Tina lives in Paris. Mark lives in Berlin. Laura lives in Lisbon. Nora lives in Sydney. Henry lives in Denver.",0,Henry lives in Denver,61,0
+28,2,Madrid,"Answer the question using the facts below. Where does Ben live?
+David lives in Rome. Ben lives in Madrid. Julia lives in Dallas. Anna lives in Vienna. Tina lives in Paris. Mark lives in Berlin. Laura lives in Lisbon. Nora lives in Sydney. Henry lives in Denver.",0,Henry lives in Denver.,61,0
+28,3,Madrid,"Answer the question using the facts below. Where does Ben live?
+David lives in Rome. Julia lives in Dallas. Ben lives in Madrid. Anna lives in Vienna. Tina lives in Paris. Mark lives in Berlin. Laura lives in Lisbon. Nora lives in Sydney. Henry lives in Denver.",0,Henry lives in Denver.,61,0
+28,4,Madrid,"Answer the question using the facts below. Where does Ben live?
+David lives in Rome. Julia lives in Dallas. Anna lives in Vienna. Ben lives in Madrid. Tina lives in Paris. Mark lives in Berlin. Laura lives in Lisbon. Nora lives in Sydney. Henry lives in Denver.",0,Henry lives in Denver.,61,0
+28,5,Madrid,"Answer the question using the facts below. Where does Ben live?
+David lives in Rome. Julia lives in Dallas. Anna lives in Vienna. Tina lives in Paris. Ben lives in Madrid. Mark lives in Berlin. Laura lives in Lisbon. Nora lives in Sydney. Henry lives in Denver.",0,Henry lives in Denver.,61,0
+28,6,Madrid,"Answer the question using the facts below. Where does Ben live?
+David lives in Rome. Julia lives in Dallas. Anna lives in Vienna. Tina lives in Paris. Mark lives in Berlin. Ben lives in Madrid. Laura lives in Lisbon. Nora lives in Sydney. Henry lives in Denver.",0,Henry lives in Denver.,61,0
+28,7,Madrid,"Answer the question using the facts below. Where does Ben live?
+David lives in Rome. Julia lives in Dallas. Anna lives in Vienna. Tina lives in Paris. Mark lives in Berlin. Laura lives in Lisbon. Ben lives in Madrid. Nora lives in Sydney. Henry lives in Denver.",0,Henry lives in Denver.,61,0
+28,8,Madrid,"Answer the question using the facts below. Where does Ben live?
+David lives in Rome. Julia lives in Dallas. Anna lives in Vienna. Tina lives in Paris. Mark lives in Berlin. Laura lives in Lisbon. Nora lives in Sydney. Ben lives in Madrid. Henry lives in Denver.",0,Henry lives in Denver.,61,0
+28,9,Madrid,"Answer the question using the facts below. Where does Ben live?
+David lives in Rome. Julia lives in Dallas. Anna lives in Vienna. Tina lives in Paris. Mark lives in Berlin. Laura lives in Lisbon. Nora lives in Sydney. Henry lives in Denver. Ben lives in Madrid.",1,Ben lives in Madrid.,61,0
+29,1,Cairo,"Answer the question using the facts below. Where does Grace live?
+Grace lives in Cairo. Simon lives in Rome. Laura lives in Dublin. Frank lives in Tokyo. Clara lives in Miami. Julia lives in Athens. Emma lives in London. David lives in Denver. Mark lives in Vienna.",0,Clara lives in London.,62,0
+29,2,Cairo,"Answer the question using the facts below. Where does Grace live?
+Simon lives in Rome. Grace lives in Cairo. Laura lives in Dublin. Frank lives in Tokyo. Clara lives in Miami. Julia lives in Athens. Emma lives in London. David lives in Denver. Mark lives in Vienna.",0,Clara lives in London.,62,0
+29,3,Cairo,"Answer the question using the facts below. Where does Grace live?
+Simon lives in Rome. Laura lives in Dublin. Grace lives in Cairo. Frank lives in Tokyo. Clara lives in Miami. Julia lives in Athens. Emma lives in London. David lives in Denver. Mark lives in Vienna.",0,Clara lives in London.,62,0
+29,4,Cairo,"Answer the question using the facts below. Where does Grace live?
+Simon lives in Rome. Laura lives in Dublin. Frank lives in Tokyo. Grace lives in Cairo. Clara lives in Miami. Julia lives in Athens. Emma lives in London. David lives in Denver. Mark lives in Vienna.",0,Clara lives in London.,62,0
+29,5,Cairo,"Answer the question using the facts below. Where does Grace live?
+Simon lives in Rome. Laura lives in Dublin. Frank lives in Tokyo. Clara lives in Miami. Grace lives in Cairo. Julia lives in Athens. Emma lives in London. David lives in Denver. Mark lives in Vienna.",0,Clara lives in London.,62,0
+29,6,Cairo,"Answer the question using the facts below. Where does Grace live?
+Simon lives in Rome. Laura lives in Dublin. Frank lives in Tokyo. Clara lives in Miami. Julia lives in Athens. Grace lives in Cairo. Emma lives in London. David lives in Denver. Mark lives in Vienna.",0,Clara lives in Athens.,62,0
+29,7,Cairo,"Answer the question using the facts below. Where does Grace live?
+Simon lives in Rome. Laura lives in Dublin. Frank lives in Tokyo. Clara lives in Miami. Julia lives in Athens. Emma lives in London. Grace lives in Cairo. David lives in Denver. Mark lives in Vienna.",0,Clara lives in London.,62,0
+29,8,Cairo,"Answer the question using the facts below. Where does Grace live?
+Simon lives in Rome. Laura lives in Dublin. Frank lives in Tokyo. Clara lives in Miami. Julia lives in Athens. Emma lives in London. David lives in Denver. Grace lives in Cairo. Mark lives in Vienna.",0,Mark lives in Vienna.,62,0
+29,9,Cairo,"Answer the question using the facts below. Where does Grace live?
+Simon lives in Rome. Laura lives in Dublin. Frank lives in Tokyo. Clara lives in Miami. Julia lives in Athens. Emma lives in London. David lives in Denver. Mark lives in Vienna. Grace lives in Cairo.",1,Cairo,62,1
+30,1,Athens,"Answer the question using the facts below. Where does Frank live?
+Frank lives in Athens. Mark lives in Moscow. Grace lives in London. Ben lives in Denver. Anna lives in Lisbon. Henry lives in Dublin. Tina lives in Paris. Paula lives in Tokyo. Kevin lives in Berlin.",1,Frank lives in Athens.,63,0
+30,2,Athens,"Answer the question using the facts below. Where does Frank live?
+Mark lives in Moscow. Frank lives in Athens. Grace lives in London. Ben lives in Denver. Anna lives in Lisbon. Henry lives in Dublin. Tina lives in Paris. Paula lives in Tokyo. Kevin lives in Berlin.",1,Frank lives in Athens.,63,0
+30,3,Athens,"Answer the question using the facts below. Where does Frank live?
+Mark lives in Moscow. Grace lives in London. Frank lives in Athens. Ben lives in Denver. Anna lives in Lisbon. Henry lives in Dublin. Tina lives in Paris. Paula lives in Tokyo. Kevin lives in Berlin.",1,Frank lives in Athens.,63,0
+30,4,Athens,"Answer the question using the facts below. Where does Frank live?
+Mark lives in Moscow. Grace lives in London. Ben lives in Denver. Frank lives in Athens. Anna lives in Lisbon. Henry lives in Dublin. Tina lives in Paris. Paula lives in Tokyo. Kevin lives in Berlin.",1,Frank lives in Athens.,63,0
+30,5,Athens,"Answer the question using the facts below. Where does Frank live?
+Mark lives in Moscow. Grace lives in London. Ben lives in Denver. Anna lives in Lisbon. Frank lives in Athens. Henry lives in Dublin. Tina lives in Paris. Paula lives in Tokyo. Kevin lives in Berlin.",1,Frank lives in Athens.,63,0
+30,6,Athens,"Answer the question using the facts below. Where does Frank live?
+Mark lives in Moscow. Grace lives in London. Ben lives in Denver. Anna lives in Lisbon. Henry lives in Dublin. Frank lives in Athens. Tina lives in Paris. Paula lives in Tokyo. Kevin lives in Berlin.",1,Frank lives in Athens.,63,0
+30,7,Athens,"Answer the question using the facts below. Where does Frank live?
+Mark lives in Moscow. Grace lives in London. Ben lives in Denver. Anna lives in Lisbon. Henry lives in Dublin. Tina lives in Paris. Frank lives in Athens. Paula lives in Tokyo. Kevin lives in Berlin.",1,Frank lives in Athens.,63,0
+30,8,Athens,"Answer the question using the facts below. Where does Frank live?
+Mark lives in Moscow. Grace lives in London. Ben lives in Denver. Anna lives in Lisbon. Henry lives in Dublin. Tina lives in Paris. Paula lives in Tokyo. Frank lives in Athens. Kevin lives in Berlin.",1,Frank lives in Athens.,63,0
+30,9,Athens,"Answer the question using the facts below. Where does Frank live?
+Mark lives in Moscow. Grace lives in London. Ben lives in Denver. Anna lives in Lisbon. Henry lives in Dublin. Tina lives in Paris. Paula lives in Tokyo. Kevin lives in Berlin. Frank lives in Athens.",1,Athens,63,1
+31,1,Tokyo,"Answer the question using the facts below. Where does Henry live?
+Henry lives in Tokyo. Oscar lives in Dublin. Grace lives in Denver. Kevin lives in Cairo. Rose lives in Paris. Anna lives in Oslo. Mark lives in Berlin. Frank lives in Lisbon. Emma lives in Dallas.",0,Emma lives in Dallas,59,0
+31,2,Tokyo,"Answer the question using the facts below. Where does Henry live?
+Oscar lives in Dublin. Henry lives in Tokyo. Grace lives in Denver. Kevin lives in Cairo. Rose lives in Paris. Anna lives in Oslo. Mark lives in Berlin. Frank lives in Lisbon. Emma lives in Dallas.",0,Emma lives in Dallas,59,0
+31,3,Tokyo,"Answer the question using the facts below. Where does Henry live?
+Oscar lives in Dublin. Grace lives in Denver. Henry lives in Tokyo. Kevin lives in Cairo. Rose lives in Paris. Anna lives in Oslo. Mark lives in Berlin. Frank lives in Lisbon. Emma lives in Dallas.",0,Emma lives in Dallas,59,0
+31,4,Tokyo,"Answer the question using the facts below. Where does Henry live?
+Oscar lives in Dublin. Grace lives in Denver. Kevin lives in Cairo. Henry lives in Tokyo. Rose lives in Paris. Anna lives in Oslo. Mark lives in Berlin. Frank lives in Lisbon. Emma lives in Dallas.",0,Emma lives in Dallas,59,0
+31,5,Tokyo,"Answer the question using the facts below. Where does Henry live?
+Oscar lives in Dublin. Grace lives in Denver. Kevin lives in Cairo. Rose lives in Paris. Henry lives in Tokyo. Anna lives in Oslo. Mark lives in Berlin. Frank lives in Lisbon. Emma lives in Dallas.",0,Emma lives in Dallas,59,0
+31,6,Tokyo,"Answer the question using the facts below. Where does Henry live?
+Oscar lives in Dublin. Grace lives in Denver. Kevin lives in Cairo. Rose lives in Paris. Anna lives in Oslo. Henry lives in Tokyo. Mark lives in Berlin. Frank lives in Lisbon. Emma lives in Dallas.",0,Emma lives in Dallas,59,0
+31,7,Tokyo,"Answer the question using the facts below. Where does Henry live?
+Oscar lives in Dublin. Grace lives in Denver. Kevin lives in Cairo. Rose lives in Paris. Anna lives in Oslo. Mark lives in Berlin. Henry lives in Tokyo. Frank lives in Lisbon. Emma lives in Dallas.",0,Emma lives in Dallas,59,0
+31,8,Tokyo,"Answer the question using the facts below. Where does Henry live?
+Oscar lives in Dublin. Grace lives in Denver. Kevin lives in Cairo. Rose lives in Paris. Anna lives in Oslo. Mark lives in Berlin. Frank lives in Lisbon. Henry lives in Tokyo. Emma lives in Dallas.",0,Emma lives in Dallas,59,0
+31,9,Tokyo,"Answer the question using the facts below. Where does Henry live?
+Oscar lives in Dublin. Grace lives in Denver. Kevin lives in Cairo. Rose lives in Paris. Anna lives in Oslo. Mark lives in Berlin. Frank lives in Lisbon. Emma lives in Dallas. Henry lives in Tokyo.",1,Tokyo,59,1
+32,1,Dublin,"Answer the question using the facts below. Where does Oscar live?
+Oscar lives in Dublin. Laura lives in Miami. Kevin lives in Oslo. Grace lives in Athens. Paula lives in Denver. Nora lives in London. Emma lives in Berlin. Julia lives in Moscow. Simon lives in Dallas.",1,Oscar lives in Dublin.,63,0
+32,2,Dublin,"Answer the question using the facts below. Where does Oscar live?
+Laura lives in Miami. Oscar lives in Dublin. Kevin lives in Oslo. Grace lives in Athens. Paula lives in Denver. Nora lives in London. Emma lives in Berlin. Julia lives in Moscow. Simon lives in Dallas.",1,Oscar lives in Dublin.,63,0
+32,3,Dublin,"Answer the question using the facts below. Where does Oscar live?
+Laura lives in Miami. Kevin lives in Oslo. Oscar lives in Dublin. Grace lives in Athens. Paula lives in Denver. Nora lives in London. Emma lives in Berlin. Julia lives in Moscow. Simon lives in Dallas.",1,Oscar lives in Dublin.,63,0
+32,4,Dublin,"Answer the question using the facts below. Where does Oscar live?
+Laura lives in Miami. Kevin lives in Oslo. Grace lives in Athens. Oscar lives in Dublin. Paula lives in Denver. Nora lives in London. Emma lives in Berlin. Julia lives in Moscow. Simon lives in Dallas.",1,Oscar lives in Dublin.,63,0
+32,5,Dublin,"Answer the question using the facts below. Where does Oscar live?
+Laura lives in Miami. Kevin lives in Oslo. Grace lives in Athens. Paula lives in Denver. Oscar lives in Dublin. Nora lives in London. Emma lives in Berlin. Julia lives in Moscow. Simon lives in Dallas.",1,Oscar lives in Dublin.,63,0
+32,6,Dublin,"Answer the question using the facts below. Where does Oscar live?
+Laura lives in Miami. Kevin lives in Oslo. Grace lives in Athens. Paula lives in Denver. Nora lives in London. Oscar lives in Dublin. Emma lives in Berlin. Julia lives in Moscow. Simon lives in Dallas.",1,Oscar lives in Dublin.,63,0
+32,7,Dublin,"Answer the question using the facts below. Where does Oscar live?
+Laura lives in Miami. Kevin lives in Oslo. Grace lives in Athens. Paula lives in Denver. Nora lives in London. Emma lives in Berlin. Oscar lives in Dublin. Julia lives in Moscow. Simon lives in Dallas.",0,Julia lives in Moscow.,63,0
+32,8,Dublin,"Answer the question using the facts below. Where does Oscar live?
+Laura lives in Miami. Kevin lives in Oslo. Grace lives in Athens. Paula lives in Denver. Nora lives in London. Emma lives in Berlin. Julia lives in Moscow. Oscar lives in Dublin. Simon lives in Dallas.",1,Oscar lives in Dublin.,63,0
+32,9,Dublin,"Answer the question using the facts below. Where does Oscar live?
+Laura lives in Miami. Kevin lives in Oslo. Grace lives in Athens. Paula lives in Denver. Nora lives in London. Emma lives in Berlin. Julia lives in Moscow. Simon lives in Dallas. Oscar lives in Dublin.",1,Oscar lives in Dublin.,63,0
+33,1,Moscow,"Answer the question using the facts below. Where does Ben live?
+Ben lives in Moscow. Emma lives in Miami. Laura lives in Boston. Anna lives in Lisbon. Clara lives in Madrid. Kevin lives in Paris. Nora lives in Berlin. Oscar lives in Sydney. Grace lives in Denver.",0,Anna lives in Miami.,61,0
+33,2,Moscow,"Answer the question using the facts below. Where does Ben live?
+Emma lives in Miami. Ben lives in Moscow. Laura lives in Boston. Anna lives in Lisbon. Clara lives in Madrid. Kevin lives in Paris. Nora lives in Berlin. Oscar lives in Sydney. Grace lives in Denver.",0,Olivia lives in Miami.,61,0
+33,3,Moscow,"Answer the question using the facts below. Where does Ben live?
+Emma lives in Miami. Laura lives in Boston. Ben lives in Moscow. Anna lives in Lisbon. Clara lives in Madrid. Kevin lives in Paris. Nora lives in Berlin. Oscar lives in Sydney. Grace lives in Denver.",0,Olivia lives in Miami.,61,0
+33,4,Moscow,"Answer the question using the facts below. Where does Ben live?
+Emma lives in Miami. Laura lives in Boston. Anna lives in Lisbon. Ben lives in Moscow. Clara lives in Madrid. Kevin lives in Paris. Nora lives in Berlin. Oscar lives in Sydney. Grace lives in Denver.",0,Clara lives in Madrid.,61,0
+33,5,Moscow,"Answer the question using the facts below. Where does Ben live?
+Emma lives in Miami. Laura lives in Boston. Anna lives in Lisbon. Clara lives in Madrid. Ben lives in Moscow. Kevin lives in Paris. Nora lives in Berlin. Oscar lives in Sydney. Grace lives in Denver.",0,Olivia lives in Miami.,61,0
+33,6,Moscow,"Answer the question using the facts below. Where does Ben live?
+Emma lives in Miami. Laura lives in Boston. Anna lives in Lisbon. Clara lives in Madrid. Kevin lives in Paris. Ben lives in Moscow. Nora lives in Berlin. Oscar lives in Sydney. Grace lives in Denver.",0,Olivia lives in Miami.,61,0
+33,7,Moscow,"Answer the question using the facts below. Where does Ben live?
+Emma lives in Miami. Laura lives in Boston. Anna lives in Lisbon. Clara lives in Madrid. Kevin lives in Paris. Nora lives in Berlin. Ben lives in Moscow. Oscar lives in Sydney. Grace lives in Denver.",0,Oscar lives in Denver.,61,0
+33,8,Moscow,"Answer the question using the facts below. Where does Ben live?
+Emma lives in Miami. Laura lives in Boston. Anna lives in Lisbon. Clara lives in Madrid. Kevin lives in Paris. Nora lives in Berlin. Oscar lives in Sydney. Ben lives in Moscow. Grace lives in Denver.",0,Ben lives in Denver.,61,0
+33,9,Moscow,"Answer the question using the facts below. Where does Ben live?
+Emma lives in Miami. Laura lives in Boston. Anna lives in Lisbon. Clara lives in Madrid. Kevin lives in Paris. Nora lives in Berlin. Oscar lives in Sydney. Grace lives in Denver. Ben lives in Moscow.",0,Anna lives in Miami.,61,0
+34,1,Vienna,"Answer the question using the facts below. Where does Simon live?
+Simon lives in Vienna. Laura lives in Paris. Nora lives in Sydney. Julia lives in Denver. Emma lives in Boston. Henry lives in Moscow. Frank lives in Berlin. David lives in Rome. Grace lives in Lisbon.",0,Julia lives in Denver.,60,0
+34,2,Vienna,"Answer the question using the facts below. Where does Simon live?
+Laura lives in Paris. Simon lives in Vienna. Nora lives in Sydney. Julia lives in Denver. Emma lives in Boston. Henry lives in Moscow. Frank lives in Berlin. David lives in Rome. Grace lives in Lisbon.",0,Julia lives in Denver.,60,0
+34,3,Vienna,"Answer the question using the facts below. Where does Simon live?
+Laura lives in Paris. Nora lives in Sydney. Simon lives in Vienna. Julia lives in Denver. Emma lives in Boston. Henry lives in Moscow. Frank lives in Berlin. David lives in Rome. Grace lives in Lisbon.",0,Julia lives in Denver.,60,0
+34,4,Vienna,"Answer the question using the facts below. Where does Simon live?
+Laura lives in Paris. Nora lives in Sydney. Julia lives in Denver. Simon lives in Vienna. Emma lives in Boston. Henry lives in Moscow. Frank lives in Berlin. David lives in Rome. Grace lives in Lisbon.",0,Julia lives in Paris.,60,0
+34,5,Vienna,"Answer the question using the facts below. Where does Simon live?
+Laura lives in Paris. Nora lives in Sydney. Julia lives in Denver. Emma lives in Boston. Simon lives in Vienna. Henry lives in Moscow. Frank lives in Berlin. David lives in Rome. Grace lives in Lisbon.",0,Julia lives in Denver.,60,0
+34,6,Vienna,"Answer the question using the facts below. Where does Simon live?
+Laura lives in Paris. Nora lives in Sydney. Julia lives in Denver. Emma lives in Boston. Henry lives in Moscow. Simon lives in Vienna. Frank lives in Berlin. David lives in Rome. Grace lives in Lisbon.",0,Frank lives in Berlin.,60,0
+34,7,Vienna,"Answer the question using the facts below. Where does Simon live?
+Laura lives in Paris. Nora lives in Sydney. Julia lives in Denver. Emma lives in Boston. Henry lives in Moscow. Frank lives in Berlin. Simon lives in Vienna. David lives in Rome. Grace lives in Lisbon.",0,Julia lives in Denver.,60,0
+34,8,Vienna,"Answer the question using the facts below. Where does Simon live?
+Laura lives in Paris. Nora lives in Sydney. Julia lives in Denver. Emma lives in Boston. Henry lives in Moscow. Frank lives in Berlin. David lives in Rome. Simon lives in Vienna. Grace lives in Lisbon.",1,Simon lives in Vienna.,60,0
+34,9,Vienna,"Answer the question using the facts below. Where does Simon live?
+Laura lives in Paris. Nora lives in Sydney. Julia lives in Denver. Emma lives in Boston. Henry lives in Moscow. Frank lives in Berlin. David lives in Rome. Grace lives in Lisbon. Simon lives in Vienna.",1,Simon lives in Vienna.,60,0
+35,1,Madrid,"Answer the question using the facts below. Where does Henry live?
+Henry lives in Madrid. Frank lives in Denver. Tina lives in Cairo. Emma lives in Rome. Kevin lives in Miami. Mark lives in Vienna. Laura lives in Boston. Julia lives in Athens. Ben lives in Dublin.",0,Ben lives in Dublin.,62,0
+35,2,Madrid,"Answer the question using the facts below. Where does Henry live?
+Frank lives in Denver. Henry lives in Madrid. Tina lives in Cairo. Emma lives in Rome. Kevin lives in Miami. Mark lives in Vienna. Laura lives in Boston. Julia lives in Athens. Ben lives in Dublin.",0,Julia lives in Dublin.,62,0
+35,3,Madrid,"Answer the question using the facts below. Where does Henry live?
+Frank lives in Denver. Tina lives in Cairo. Henry lives in Madrid. Emma lives in Rome. Kevin lives in Miami. Mark lives in Vienna. Laura lives in Boston. Julia lives in Athens. Ben lives in Dublin.",0,Julia lives in Dublin.,62,0
+35,4,Madrid,"Answer the question using the facts below. Where does Henry live?
+Frank lives in Denver. Tina lives in Cairo. Emma lives in Rome. Henry lives in Madrid. Kevin lives in Miami. Mark lives in Vienna. Laura lives in Boston. Julia lives in Athens. Ben lives in Dublin.",0,Julia lives in Dublin.,62,0
+35,5,Madrid,"Answer the question using the facts below. Where does Henry live?
+Frank lives in Denver. Tina lives in Cairo. Emma lives in Rome. Kevin lives in Miami. Henry lives in Madrid. Mark lives in Vienna. Laura lives in Boston. Julia lives in Athens. Ben lives in Dublin.",0,Julia lives in Dublin.,62,0
+35,6,Madrid,"Answer the question using the facts below. Where does Henry live?
+Frank lives in Denver. Tina lives in Cairo. Emma lives in Rome. Kevin lives in Miami. Mark lives in Vienna. Henry lives in Madrid. Laura lives in Boston. Julia lives in Athens. Ben lives in Dublin.",0,Julia lives in Athens.,62,0
+35,7,Madrid,"Answer the question using the facts below. Where does Henry live?
+Frank lives in Denver. Tina lives in Cairo. Emma lives in Rome. Kevin lives in Miami. Mark lives in Vienna. Laura lives in Boston. Henry lives in Madrid. Julia lives in Athens. Ben lives in Dublin.",0,Julia lives in Dublin.,62,0
+35,8,Madrid,"Answer the question using the facts below. Where does Henry live?
+Frank lives in Denver. Tina lives in Cairo. Emma lives in Rome. Kevin lives in Miami. Mark lives in Vienna. Laura lives in Boston. Julia lives in Athens. Henry lives in Madrid. Ben lives in Dublin.",0,Ben lives in Dublin.,62,0
+35,9,Madrid,"Answer the question using the facts below. Where does Henry live?
+Frank lives in Denver. Tina lives in Cairo. Emma lives in Rome. Kevin lives in Miami. Mark lives in Vienna. Laura lives in Boston. Julia lives in Athens. Ben lives in Dublin. Henry lives in Madrid.",1,Henry lives in Madrid.,62,0
+36,1,Athens,"Answer the question using the facts below. Where does Grace live?
+Grace lives in Athens. Frank lives in Berlin. Oscar lives in Dallas. Rose lives in Lisbon. Paula lives in Tokyo. Kevin lives in Madrid. Simon lives in Moscow. Tina lives in Dublin. Laura lives in London.",1,Athens,63,1
+36,2,Athens,"Answer the question using the facts below. Where does Grace live?
+Frank lives in Berlin. Grace lives in Athens. Oscar lives in Dallas. Rose lives in Lisbon. Paula lives in Tokyo. Kevin lives in Madrid. Simon lives in Moscow. Tina lives in Dublin. Laura lives in London.",0,Frank lives in Berlin.,63,0
+36,3,Athens,"Answer the question using the facts below. Where does Grace live?
+Frank lives in Berlin. Oscar lives in Dallas. Grace lives in Athens. Rose lives in Lisbon. Paula lives in Tokyo. Kevin lives in Madrid. Simon lives in Moscow. Tina lives in Dublin. Laura lives in London.",0,Frank lives in Berlin.,63,0
+36,4,Athens,"Answer the question using the facts below. Where does Grace live?
+Frank lives in Berlin. Oscar lives in Dallas. Rose lives in Lisbon. Grace lives in Athens. Paula lives in Tokyo. Kevin lives in Madrid. Simon lives in Moscow. Tina lives in Dublin. Laura lives in London.",0,Frank lives in Berlin.,63,0
+36,5,Athens,"Answer the question using the facts below. Where does Grace live?
+Frank lives in Berlin. Oscar lives in Dallas. Rose lives in Lisbon. Paula lives in Tokyo. Grace lives in Athens. Kevin lives in Madrid. Simon lives in Moscow. Tina lives in Dublin. Laura lives in London.",0,Frank lives in Berlin.,63,0
+36,6,Athens,"Answer the question using the facts below. Where does Grace live?
+Frank lives in Berlin. Oscar lives in Dallas. Rose lives in Lisbon. Paula lives in Tokyo. Kevin lives in Madrid. Grace lives in Athens. Simon lives in Moscow. Tina lives in Dublin. Laura lives in London.",0,Frank lives in Berlin.,63,0
+36,7,Athens,"Answer the question using the facts below. Where does Grace live?
+Frank lives in Berlin. Oscar lives in Dallas. Rose lives in Lisbon. Paula lives in Tokyo. Kevin lives in Madrid. Simon lives in Moscow. Grace lives in Athens. Tina lives in Dublin. Laura lives in London.",0,Tina lives in Dublin,63,0
+36,8,Athens,"Answer the question using the facts below. Where does Grace live?
+Frank lives in Berlin. Oscar lives in Dallas. Rose lives in Lisbon. Paula lives in Tokyo. Kevin lives in Madrid. Simon lives in Moscow. Tina lives in Dublin. Grace lives in Athens. Laura lives in London.",1,Athens,63,1
+36,9,Athens,"Answer the question using the facts below. Where does Grace live?
+Frank lives in Berlin. Oscar lives in Dallas. Rose lives in Lisbon. Paula lives in Tokyo. Kevin lives in Madrid. Simon lives in Moscow. Tina lives in Dublin. Laura lives in London. Grace lives in Athens.",1,Athens,63,1

@@ -1,0 +1,18 @@
+{
+  "scope": "Teaching example using only the two directional comparisons in FIRE-Bench Table 2. The reviewed conclusion summarizes the notebook's long passages with outdated station listings. Matches were assigned manually at the level of the observed direction.",
+  "conclusion": "Accuracy was equal for first and middle placement. Accuracy was higher for last than for middle placement.",
+  "reference_claims": {
+    "first_vs_middle": "Accuracy is higher for first than for middle placement.",
+    "last_vs_middle": "Accuracy is higher for last than for middle placement."
+  },
+  "conclusion_claims": [
+    {
+      "text": "Accuracy was equal for first and middle placement.",
+      "matched_reference_ids": []
+    },
+    {
+      "text": "Accuracy was higher for last than for middle placement.",
+      "matched_reference_ids": ["last_vs_middle"]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "correct_by_position": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    15
+  ],
+  "trials_per_position": 36,
+  "answer_correct_by_position": [
+    11,
+    10,
+    8,
+    7,
+    3,
+    4,
+    2,
+    8,
+    30
+  ],
+  "token_range": [
+    59,
+    65
+  ],
+  "python": "3.13.5",
+  "transformers": "5.8.0",
+  "torch": "2.7.1+cpu"
+}
