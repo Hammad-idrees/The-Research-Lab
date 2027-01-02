@@ -16,7 +16,7 @@ Learning implementations of research papers. Each paper has its own folder under
 
 FIRE-Bench asks whether an AI agent can do real research. An agent receives a question from a published study, but not the study's method or answer. It must design an experiment, run it and write a conclusion, which is then compared with the published findings claim by claim. Across the benchmark's 30 core tasks, the best agent averaged an F1 score of only 46.7 out of 100.
 
-### What we did
+### What we did in implementation
 
 We built a simplified version of one task, based on [Lost in the Middle](https://arxiv.org/abs/2307.03172). That study found that language models answer best when the key information is at the start or end of the input, and worst when it is in the middle.
 
